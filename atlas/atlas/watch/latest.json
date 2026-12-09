@@ -1,15 +1,15 @@
 {
- "from": "2026-12-07T11:55:00Z",
- "to": "2026-12-08T11:55:00Z",
- "day": "2026-12-08",
- "generatedAt": "2026-12-08T11:56:38Z",
+ "from": "2026-12-08T12:55:00Z",
+ "to": "2026-12-09T12:55:00Z",
+ "day": "2026-12-09",
+ "generatedAt": "2026-12-09T13:06:06Z",
  "axial200Hz": "Navy Diversion",
  "counts": {
   "diverted": 24,
   "unchecked": 6,
-  "no_data": 42,
-  "ok": 26,
-  "failed": 21
+  "no_data": 58,
+  "failed": 21,
+  "ok": 10
  },
  "sensors": [
   {
@@ -19,13 +19,14 @@
    "site": "ashes-hydrothermal-field-axial-seamount",
    "method": "earthscope",
    "gap": 10,
-   "coverage": 0.999,
-   "longestGapMin": 1,
-   "lastData": "2026-12-08T11:53:53Z",
+   "coverage": 1.0,
+   "longestGapMin": 0,
+   "lastData": "2026-12-09T12:55:00Z",
    "highRate": {
     "channel": "EHZ",
     "hoursProbed": 24,
     "hoursMissing": [
+     0,
      1,
      2,
      3,
@@ -63,12 +64,15 @@
    "method": "earthscope",
    "gap": 10,
    "coverage": 1.0,
-   "longestGapMin": 1,
-   "lastData": "2026-12-08T11:54:29Z",
+   "longestGapMin": 0,
+   "lastData": "2026-12-09T12:55:00Z",
    "highRate": {
     "channel": "EHZ",
     "hoursProbed": 24,
     "hoursMissing": [
+     0,
+     1,
+     2,
      3,
      4,
      5,
@@ -103,9 +107,9 @@
    "site": "axial-seamount-base",
    "method": "earthscope",
    "gap": 30,
-   "coverage": 0.999,
-   "longestGapMin": 1,
-   "lastData": "2026-12-08T11:53:52Z",
+   "coverage": 1.0,
+   "longestGapMin": 0,
+   "lastData": "2026-12-09T12:55:00Z",
    "highRate": {
     "channel": "HDH",
     "hoursProbed": 24,
@@ -147,14 +151,15 @@
    "site": "axial-seamount-base-2",
    "method": "earthscope",
    "gap": 10,
-   "coverage": 0.999,
-   "longestGapMin": 1,
-   "lastData": "2026-12-08T11:53:52Z",
+   "coverage": 1.0,
+   "longestGapMin": 0,
+   "lastData": "2026-12-09T12:55:00Z",
    "highRate": {
     "channel": "HHZ",
     "hoursProbed": 24,
     "hoursMissing": [
      0,
+     1,
      2,
      3,
      4,
@@ -192,13 +197,15 @@
    "gap": 10,
    "coverage": 1.0,
    "longestGapMin": 0,
-   "lastData": "2026-12-08T11:54:31Z",
+   "lastData": "2026-12-09T12:55:00Z",
    "highRate": {
     "channel": "HHZ",
     "hoursProbed": 24,
     "hoursMissing": [
      0,
+     1,
      2,
+     3,
      4,
      5,
      6,
@@ -245,11 +252,14 @@
    "gap": 30,
    "coverage": 1.0,
    "longestGapMin": 0,
-   "lastData": "2026-12-08T11:54:31Z",
+   "lastData": "2026-12-09T12:55:00Z",
    "highRate": {
     "channel": "HDH",
     "hoursProbed": 24,
     "hoursMissing": [
+     0,
+     1,
+     2,
      3,
      4,
      5,
@@ -285,16 +295,19 @@
    "method": "earthscope",
    "gap": 10,
    "coverage": 1.0,
-   "longestGapMin": 1,
-   "lastData": "2026-12-08T11:54:27Z",
+   "longestGapMin": 0,
+   "lastData": "2026-12-09T12:55:00Z",
    "highRate": {
     "channel": "EHZ",
     "hoursProbed": 24,
     "hoursMissing": [
+     0,
      1,
      2,
      3,
      4,
+     5,
+     6,
      7,
      8,
      9,
@@ -327,12 +340,14 @@
    "gap": 10,
    "coverage": 1.0,
    "longestGapMin": 0,
-   "lastData": "2026-12-08T11:54:31Z",
+   "lastData": "2026-12-09T12:55:00Z",
    "highRate": {
     "channel": "HHZ",
     "hoursProbed": 24,
     "hoursMissing": [
+     0,
      1,
+     2,
      3,
      4,
      5,
@@ -369,11 +384,12 @@
    "gap": 30,
    "coverage": 1.0,
    "longestGapMin": 0,
-   "lastData": "2026-12-08T11:54:31Z",
+   "lastData": "2026-12-09T12:55:00Z",
    "highRate": {
     "channel": "HDH",
     "hoursProbed": 24,
     "hoursMissing": [
+     0,
      1,
      2,
      3,
@@ -410,15 +426,19 @@
    "site": "axial-seamount-eastern-caldera-3",
    "method": "earthscope",
    "gap": 10,
-   "coverage": 0.999,
-   "longestGapMin": 1,
-   "lastData": "2026-12-08T11:54:00Z",
+   "coverage": 1.0,
+   "longestGapMin": 0,
+   "lastData": "2026-12-09T12:55:00Z",
    "highRate": {
     "channel": "EHZ",
     "hoursProbed": 24,
     "hoursMissing": [
      0,
+     1,
+     2,
      3,
+     4,
+     5,
      6,
      7,
      8,
@@ -450,16 +470,19 @@
    "site": "axial-seamount-international-district",
    "method": "earthscope",
    "gap": 10,
-   "coverage": 0.999,
-   "longestGapMin": 1,
-   "lastData": "2026-12-08T11:54:08Z",
+   "coverage": 1.0,
+   "longestGapMin": 0,
+   "lastData": "2026-12-09T12:55:00Z",
    "highRate": {
     "channel": "EHZ",
     "hoursProbed": 24,
     "hoursMissing": [
+     0,
      1,
      2,
+     3,
      4,
+     5,
      6,
      7,
      8,
@@ -493,13 +516,14 @@
    "gap": 10,
    "coverage": 1.0,
    "longestGapMin": 0,
-   "lastData": "2026-12-08T11:54:57Z",
+   "lastData": "2026-12-09T12:55:00Z",
    "highRate": {
     "channel": "HHZ",
     "hoursProbed": 24,
     "hoursMissing": [
      0,
      1,
+     2,
      3,
      4,
      5,
@@ -536,15 +560,18 @@
    "gap": 30,
    "coverage": 1.0,
    "longestGapMin": 0,
-   "lastData": "2026-12-08T11:54:57Z",
+   "lastData": "2026-12-09T12:55:00Z",
    "highRate": {
     "channel": "HDH",
     "hoursProbed": 24,
     "hoursMissing": [
      0,
+     1,
+     2,
      3,
      4,
      5,
+     6,
      7,
      8,
      9,
@@ -576,15 +603,19 @@
    "method": "earthscope",
    "gap": 30,
    "coverage": 1.0,
-   "longestGapMin": 1,
-   "lastData": "2026-12-08T11:54:23Z",
+   "longestGapMin": 0,
+   "lastData": "2026-12-09T12:55:00Z",
    "highRate": {
     "channel": "HDH",
     "hoursProbed": 24,
     "hoursMissing": [
+     0,
+     1,
      2,
+     3,
      4,
      5,
+     6,
      7,
      8,
      9,
@@ -617,7 +648,7 @@
    "gap": 10,
    "coverage": 1.0,
    "longestGapMin": 0,
-   "lastData": "2026-12-08T11:54:31Z",
+   "lastData": "2026-12-09T12:55:00Z",
    "highRate": {
     "channel": "EHZ",
     "hoursProbed": 24,
@@ -625,6 +656,7 @@
      0,
      1,
      2,
+     3,
      4,
      5,
      6,
@@ -659,16 +691,19 @@
    "method": "earthscope",
    "gap": 10,
    "coverage": 1.0,
-   "longestGapMin": 1,
-   "lastData": "2026-12-08T11:54:23Z",
+   "longestGapMin": 0,
+   "lastData": "2026-12-09T12:55:00Z",
    "highRate": {
     "channel": "HHZ",
     "hoursProbed": 24,
     "hoursMissing": [
+     0,
      1,
      2,
      3,
+     4,
      5,
+     6,
      7,
      8,
      9,
@@ -700,8 +735,8 @@
    "method": "earthscope",
    "gap": 10,
    "coverage": 1.0,
-   "longestGapMin": 1,
-   "lastData": "2026-12-08T11:54:24Z",
+   "longestGapMin": 0,
+   "lastData": "2026-12-09T12:55:00Z",
    "highRate": {
     "channel": "EHZ",
     "hoursProbed": 24,
@@ -709,6 +744,7 @@
      0,
      1,
      2,
+     3,
      4,
      5,
      6,
@@ -743,14 +779,17 @@
    "method": "earthscope",
    "gap": 10,
    "coverage": 1.0,
-   "longestGapMin": 1,
-   "lastData": "2026-12-08T11:54:29Z",
+   "longestGapMin": 0,
+   "lastData": "2026-12-09T12:55:00Z",
    "highRate": {
     "channel": "EHZ",
     "hoursProbed": 24,
     "hoursMissing": [
+     0,
      1,
      2,
+     3,
+     4,
      5,
      6,
      7,
@@ -783,18 +822,11 @@
    "site": "axial-seamount-central-caldera",
    "method": "erddap",
    "gap": 30,
-   "note": {
-    "title": "Data output stopped - again",
-    "message": "No data output or ping response. Power cycle did not fix the issue, and large ground fault persists (730,-28). Instrument powered down for now. 11/8/26 - unable to regain comms with instrument after multiple power cycle. Instrument set to failed.",
-    "category": "INSTRUMENT_FAULT",
-    "startedAt": "2026-10-28T22:39:00+00:00"
-   },
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-07T12:17:00Z",
+   "erddapNewest": "2026-12-08T12:41:00Z",
    "state": "no_data",
    "coverage": 0.0,
    "lastData": "2026-10-28T22:38:00Z",
-   "detail": "ERDDAP's rows in the 24 hours hold no measured value",
    "since": "2026-10-28"
   },
   {
@@ -818,12 +850,6 @@
    "site": "oregon-offshore-cabled-shallow-profiler-mooring",
    "method": "erddap",
    "gap": 360,
-   "note": {
-    "title": "SF01B and instruments set to offline",
-    "message": "setting instruments to offline to reflect accurate state of the system.",
-    "category": "NOTE",
-    "startedAt": "2026-08-04T22:52:15+00:00"
-   },
    "source": "OOI ERDDAP",
    "erddapNewest": "2026-08-03T17:22:00Z",
    "state": "no_data",
@@ -838,12 +864,6 @@
    "site": "oregon-offshore-cabled-shallow-profiler-mooring",
    "method": "erddap",
    "gap": 360,
-   "note": {
-    "title": "SF01B and instruments set to offline",
-    "message": "setting instruments to offline to reflect accurate state of the system.",
-    "category": "NOTE",
-    "startedAt": "2026-08-04T22:52:15+00:00"
-   },
    "source": "OOI ERDDAP",
    "erddapNewest": "2026-08-03T17:22:00Z",
    "state": "no_data",
@@ -858,12 +878,6 @@
    "site": "oregon-offshore-cabled-shallow-profiler-mooring",
    "method": "erddap",
    "gap": 900,
-   "note": {
-    "title": "SF01B and instruments set to offline",
-    "message": "setting instruments to offline to reflect accurate state of the system.",
-    "category": "NOTE",
-    "startedAt": "2026-08-04T22:52:15+00:00"
-   },
    "source": "OOI ERDDAP",
    "erddapNewest": "2026-08-03T15:14:00Z",
    "state": "no_data",
@@ -878,12 +892,6 @@
    "site": "oregon-offshore-cabled-shallow-profiler-mooring",
    "method": "erddap",
    "gap": 360,
-   "note": {
-    "title": "SF01B and instruments set to offline",
-    "message": "setting instruments to offline to reflect accurate state of the system.",
-    "category": "NOTE",
-    "startedAt": "2026-08-04T22:52:15+00:00"
-   },
    "source": "OOI ERDDAP",
    "erddapNewest": "2026-08-03T17:22:00Z",
    "state": "no_data",
@@ -898,12 +906,6 @@
    "site": "oregon-offshore-cabled-shallow-profiler-mooring",
    "method": "erddap",
    "gap": 360,
-   "note": {
-    "title": "SF01B and instruments set to offline",
-    "message": "setting instruments to offline to reflect accurate state of the system.",
-    "category": "NOTE",
-    "startedAt": "2026-08-04T22:52:15+00:00"
-   },
    "source": "OOI ERDDAP",
    "erddapNewest": "2026-08-03T17:22:00Z",
    "state": "no_data",
@@ -918,12 +920,6 @@
    "site": "oregon-offshore-cabled-shallow-profiler-mooring",
    "method": "erddap",
    "gap": 360,
-   "note": {
-    "title": "SF01B and instruments set to offline",
-    "message": "setting instruments to offline to reflect accurate state of the system.",
-    "category": "NOTE",
-    "startedAt": "2026-08-04T22:52:15+00:00"
-   },
    "source": "OOI ERDDAP",
    "erddapNewest": "2026-08-03T17:22:00Z",
    "state": "no_data",
@@ -938,12 +934,6 @@
    "site": "oregon-offshore-cabled-shallow-profiler-mooring",
    "method": "erddap",
    "gap": 900,
-   "note": {
-    "title": "SF01B and instruments set to offline",
-    "message": "setting instruments to offline to reflect accurate state of the system.",
-    "category": "NOTE",
-    "startedAt": "2026-08-04T22:52:15+00:00"
-   },
    "source": "OOI ERDDAP",
    "erddapNewest": "2026-08-03T08:29:00Z",
    "state": "no_data",
@@ -958,12 +948,6 @@
    "site": "oregon-offshore-cabled-shallow-profiler-mooring",
    "method": "erddap",
    "gap": 360,
-   "note": {
-    "title": "SF01B and instruments set to offline",
-    "message": "setting instruments to offline to reflect accurate state of the system.",
-    "category": "NOTE",
-    "startedAt": "2026-08-04T22:52:15+00:00"
-   },
    "source": "OOI ERDDAP",
    "erddapNewest": "2026-08-03T17:22:00Z",
    "state": "no_data",
@@ -978,12 +962,6 @@
    "site": "oregon-offshore-cabled-shallow-profiler-mooring",
    "method": "erddap",
    "gap": 900,
-   "note": {
-    "title": "SF01B and instruments set to offline",
-    "message": "setting instruments to offline to reflect accurate state of the system.",
-    "category": "NOTE",
-    "startedAt": "2026-08-04T22:52:15+00:00"
-   },
    "source": "OOI ERDDAP",
    "erddapNewest": "2026-07-09T02:16:00Z",
    "state": "no_data",
@@ -999,17 +977,15 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-07T11:59:00Z",
-   "state": "ok",
-   "coverage": 1.0,
-   "longestGapMin": 0,
-   "lastData": "2026-12-07T11:59:00Z",
-   "checkedTo": "2026-12-07T11:59:00Z",
+   "erddapNewest": "2026-12-08T12:25:00Z",
+   "state": "no_data",
+   "coverage": 0.0,
+   "lastData": "2026-12-08T12:24:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-11-15"
+   "since": "2026-12-08"
   },
   {
    "id": "RS03ASHS-MJ03B-09-BOTPTA304",
@@ -1019,17 +995,15 @@
    "method": "nereus",
    "gap": 30,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-07T12:00:00Z",
-   "state": "ok",
-   "coverage": 1.0,
-   "longestGapMin": 0,
-   "lastData": "2026-12-07T12:00:00Z",
-   "checkedTo": "2026-12-07T12:00:00Z",
+   "erddapNewest": "2026-12-08T12:25:00Z",
+   "state": "no_data",
+   "coverage": 0.0,
+   "lastData": "2026-12-08T12:24:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-01"
+   "since": "2026-12-08"
   },
   {
    "id": "RS03ASHS-MJ03B-10-CTDPFB304",
@@ -1039,17 +1013,15 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-07T12:00:00Z",
-   "state": "ok",
-   "coverage": 1.0,
-   "longestGapMin": 0,
-   "lastData": "2026-12-07T12:00:00Z",
-   "checkedTo": "2026-12-07T12:00:00Z",
+   "erddapNewest": "2026-12-08T12:26:00Z",
+   "state": "no_data",
+   "coverage": 0.0,
+   "lastData": "2026-12-08T12:25:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-11-15"
+   "since": "2026-12-08"
   },
   {
    "id": "RS03ASHS-PN03B-06-CAMHDA301",
@@ -1092,17 +1064,15 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-07T12:04:00Z",
-   "state": "ok",
-   "coverage": 1.0,
-   "longestGapMin": 0,
-   "lastData": "2026-12-07T12:04:00Z",
-   "checkedTo": "2026-12-07T12:04:00Z",
+   "erddapNewest": "2026-12-08T12:29:00Z",
+   "state": "no_data",
+   "coverage": 0.0,
+   "lastData": "2026-12-08T12:28:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-11-15"
+   "since": "2026-12-08"
   },
   {
    "id": "RS03AXBS-LJ03A-12-DOSTAD301",
@@ -1112,17 +1082,15 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-07T12:01:00Z",
-   "state": "ok",
-   "coverage": 1.0,
-   "longestGapMin": 0,
-   "lastData": "2026-12-07T12:01:00Z",
-   "checkedTo": "2026-12-07T12:01:00Z",
+   "erddapNewest": "2026-12-08T12:27:00Z",
+   "state": "no_data",
+   "coverage": 0.0,
+   "lastData": "2026-12-08T12:26:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-11-15"
+   "since": "2026-12-08"
   },
   {
    "id": "RS03AXBS-MJ03A-06-PRESTA301",
@@ -1133,16 +1101,14 @@
    "gap": 30,
    "source": "OOI ERDDAP",
    "erddapNewest": "2026-12-07T12:03:00Z",
-   "state": "ok",
-   "coverage": 1.0,
-   "longestGapMin": 0,
-   "lastData": "2026-12-07T12:03:00Z",
-   "checkedTo": "2026-12-07T12:03:00Z",
+   "state": "no_data",
+   "coverage": 0.0,
+   "lastData": "2026-12-07T12:02:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-11-15"
+   "since": "2026-12-07"
   },
   {
    "id": "RS03AXBS-MJ03A-12-VEL3DB301",
@@ -1152,17 +1118,15 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-07T12:01:00Z",
-   "state": "ok",
-   "coverage": 1.0,
-   "longestGapMin": 0,
-   "lastData": "2026-12-07T12:01:00Z",
-   "checkedTo": "2026-12-07T12:01:00Z",
+   "erddapNewest": "2026-12-08T12:26:00Z",
+   "state": "no_data",
+   "coverage": 0.0,
+   "lastData": "2026-12-08T12:25:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-11-15"
+   "since": "2026-12-08"
   },
   {
    "id": "RS03AXPS-PC03A-05-ADCPTD302",
@@ -1212,17 +1176,15 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-07T12:14:00Z",
-   "state": "ok",
-   "coverage": 1.0,
-   "longestGapMin": 0,
-   "lastData": "2026-12-07T12:14:00Z",
-   "checkedTo": "2026-12-07T12:14:00Z",
+   "erddapNewest": "2026-12-08T12:38:00Z",
+   "state": "no_data",
+   "coverage": 0.0,
+   "lastData": "2026-12-08T12:37:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-01"
+   "since": "2026-12-08"
   },
   {
    "id": "RS03AXPS-PC03A-4A-DOSTAD303",
@@ -1250,17 +1212,15 @@
    "method": "nereus",
    "gap": 240,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-07T12:00:00Z",
+   "erddapNewest": "2026-12-08T12:00:00Z",
    "state": "no_data",
    "coverage": 0.0,
-   "longestGapMin": 5,
-   "lastData": null,
-   "checkedTo": "2026-12-07T12:00:00Z",
+   "lastData": "2026-12-08T11:00:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-07"
+   "since": "2026-12-08"
   },
   {
    "id": "RS03AXPS-PC03A-4C-FLORDD303",
@@ -1270,17 +1230,15 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-07T12:15:00Z",
-   "state": "ok",
-   "coverage": 1.0,
-   "longestGapMin": 0,
-   "lastData": "2026-12-07T12:15:00Z",
-   "checkedTo": "2026-12-07T12:15:00Z",
+   "erddapNewest": "2026-12-08T12:39:00Z",
+   "state": "no_data",
+   "coverage": 0.0,
+   "lastData": "2026-12-08T12:38:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-01"
+   "since": "2026-12-08"
   },
   {
    "id": "RS03AXPS-SF03A-2A-CTDPFA302",
@@ -1289,24 +1247,16 @@
    "site": "axial-seamount-base",
    "method": "nereus",
    "gap": 360,
-   "note": {
-    "title": "03A Shallow Profiler daily profiles reduced",
-    "message": "The 03A shallow profiler system's number of daily scheduled profiles has been reduced from 9 to 4 to extend the operational life of the system in its second year of deployment. The profiles that will still be executed begin at the following UTC times: 0301 (normal), 0726(stepped), 1606(normal), and 2046(stepped).",
-    "category": "NOTE",
-    "startedAt": "2026-08-31T20:13:16+00:00"
-   },
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-07T12:11:00Z",
-   "state": "ok",
-   "coverage": 1.0,
-   "longestGapMin": 0,
-   "lastData": "2026-12-07T12:11:00Z",
-   "checkedTo": "2026-12-07T12:11:00Z",
+   "erddapNewest": "2026-12-08T12:35:00Z",
+   "state": "no_data",
+   "coverage": 0.0,
+   "lastData": "2026-12-08T12:34:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-11-15"
+   "since": "2026-12-08"
   },
   {
    "id": "RS03AXPS-SF03A-2A-DOFSTA302",
@@ -1315,24 +1265,16 @@
    "site": "axial-seamount-base",
    "method": "nereus",
    "gap": 360,
-   "note": {
-    "title": "03A Shallow Profiler daily profiles reduced",
-    "message": "The 03A shallow profiler system's number of daily scheduled profiles has been reduced from 9 to 4 to extend the operational life of the system in its second year of deployment. The profiles that will still be executed begin at the following UTC times: 0301 (normal), 0726(stepped), 1606(normal), and 2046(stepped).",
-    "category": "NOTE",
-    "startedAt": "2026-08-31T20:13:16+00:00"
-   },
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-07T12:13:00Z",
-   "state": "ok",
-   "coverage": 1.0,
-   "longestGapMin": 0,
-   "lastData": "2026-12-07T12:13:00Z",
-   "checkedTo": "2026-12-07T12:13:00Z",
+   "erddapNewest": "2026-12-08T12:37:00Z",
+   "state": "no_data",
+   "coverage": 0.0,
+   "lastData": "2026-12-08T12:36:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-11-15"
+   "since": "2026-12-08"
   },
   {
    "id": "RS03AXPS-SF03A-2D-PHSENA301",
@@ -1341,22 +1283,16 @@
    "site": "axial-seamount-base",
    "method": "nereus",
    "gap": 900,
-   "note": {
-    "title": "03A Shallow Profiler daily profiles reduced",
-    "message": "The 03A shallow profiler system's number of daily scheduled profiles has been reduced from 9 to 4 to extend the operational life of the system in its second year of deployment. The profiles that will still be executed begin at the following UTC times: 0301 (normal), 0726(stepped), 1606(normal), and 2046(stepped).",
-    "category": "NOTE",
-    "startedAt": "2026-08-31T20:13:16+00:00"
-   },
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-07T10:12:00Z",
+   "erddapNewest": "2026-12-08T09:06:00Z",
    "state": "no_data",
    "coverage": 0.0,
-   "lastData": "2026-12-07T10:01:00Z",
+   "lastData": "2026-12-08T08:55:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-07"
+   "since": "2026-12-08"
   },
   {
    "id": "RS03AXPS-SF03A-3A-FLORTD301",
@@ -1365,24 +1301,16 @@
    "site": "axial-seamount-base",
    "method": "nereus",
    "gap": 360,
-   "note": {
-    "title": "03A Shallow Profiler daily profiles reduced",
-    "message": "The 03A shallow profiler system's number of daily scheduled profiles has been reduced from 9 to 4 to extend the operational life of the system in its second year of deployment. The profiles that will still be executed begin at the following UTC times: 0301 (normal), 0726(stepped), 1606(normal), and 2046(stepped).",
-    "category": "NOTE",
-    "startedAt": "2026-08-31T20:13:16+00:00"
-   },
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-07T12:13:00Z",
-   "state": "ok",
-   "coverage": 1.0,
-   "longestGapMin": 0,
-   "lastData": "2026-12-07T12:13:00Z",
-   "checkedTo": "2026-12-07T12:13:00Z",
+   "erddapNewest": "2026-12-08T12:37:00Z",
+   "state": "no_data",
+   "coverage": 0.0,
+   "lastData": "2026-12-08T12:36:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-01"
+   "since": "2026-12-08"
   },
   {
    "id": "RS03AXPS-SF03A-3B-OPTAAD301",
@@ -1391,12 +1319,6 @@
    "site": "axial-seamount-base",
    "method": "nereus",
    "gap": 360,
-   "note": {
-    "title": "03A Shallow Profiler daily profiles reduced",
-    "message": "The 03A shallow profiler system's number of daily scheduled profiles has been reduced from 9 to 4 to extend the operational life of the system in its second year of deployment. The profiles that will still be executed begin at the following UTC times: 0301 (normal), 0726(stepped), 1606(normal), and 2046(stepped).",
-    "category": "NOTE",
-    "startedAt": "2026-08-31T20:13:16+00:00"
-   },
    "state": "failed",
    "detail": "Nereus unreachable",
    "since": "2026-11-25"
@@ -1408,19 +1330,11 @@
    "site": "axial-seamount-base",
    "method": "nereus",
    "gap": 360,
-   "note": {
-    "title": "03A Shallow Profiler daily profiles reduced",
-    "message": "The 03A shallow profiler system's number of daily scheduled profiles has been reduced from 9 to 4 to extend the operational life of the system in its second year of deployment. The profiles that will still be executed begin at the following UTC times: 0301 (normal), 0726(stepped), 1606(normal), and 2046(stepped).",
-    "category": "NOTE",
-    "startedAt": "2026-08-31T20:13:16+00:00"
-   },
    "source": "OOI ERDDAP",
    "erddapNewest": "2026-12-07T12:10:00Z",
-   "state": "ok",
-   "coverage": 1.0,
-   "longestGapMin": 0,
-   "lastData": "2026-12-07T12:10:00Z",
-   "checkedTo": "2026-12-07T12:10:00Z",
+   "state": "no_data",
+   "coverage": 0.0,
+   "lastData": "2026-12-07T12:09:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
@@ -1434,12 +1348,6 @@
    "site": "axial-seamount-base",
    "method": "nereus",
    "gap": 360,
-   "note": {
-    "title": "03A Shallow Profiler daily profiles reduced",
-    "message": "The 03A shallow profiler system's number of daily scheduled profiles has been reduced from 9 to 4 to extend the operational life of the system in its second year of deployment. The profiles that will still be executed begin at the following UTC times: 0301 (normal), 0726(stepped), 1606(normal), and 2046(stepped).",
-    "category": "NOTE",
-    "startedAt": "2026-08-31T20:13:16+00:00"
-   },
    "source": "OOI ERDDAP",
    "erddapNewest": "2026-09-30T10:52:00Z",
    "state": "no_data",
@@ -1458,22 +1366,16 @@
    "site": "axial-seamount-base",
    "method": "nereus",
    "gap": 900,
-   "note": {
-    "title": "03A Shallow Profiler daily profiles reduced",
-    "message": "The 03A shallow profiler system's number of daily scheduled profiles has been reduced from 9 to 4 to extend the operational life of the system in its second year of deployment. The profiles that will still be executed begin at the following UTC times: 0301 (normal), 0726(stepped), 1606(normal), and 2046(stepped).",
-    "category": "NOTE",
-    "startedAt": "2026-08-31T20:13:16+00:00"
-   },
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-07T07:45:00Z",
+   "erddapNewest": "2026-12-08T07:43:00Z",
    "state": "no_data",
    "coverage": 0.0,
-   "lastData": "2026-12-07T07:44:00Z",
+   "lastData": "2026-12-08T07:42:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-07"
+   "since": "2026-12-08"
   },
   {
    "id": "RS03AXPS-SF03A-4B-VELPTD302",
@@ -1482,24 +1384,16 @@
    "site": "axial-seamount-base",
    "method": "nereus",
    "gap": 360,
-   "note": {
-    "title": "03A Shallow Profiler daily profiles reduced",
-    "message": "The 03A shallow profiler system's number of daily scheduled profiles has been reduced from 9 to 4 to extend the operational life of the system in its second year of deployment. The profiles that will still be executed begin at the following UTC times: 0301 (normal), 0726(stepped), 1606(normal), and 2046(stepped).",
-    "category": "NOTE",
-    "startedAt": "2026-08-31T20:13:16+00:00"
-   },
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-07T12:12:00Z",
-   "state": "ok",
-   "coverage": 1.0,
-   "longestGapMin": 0,
-   "lastData": "2026-12-07T12:12:00Z",
-   "checkedTo": "2026-12-07T12:12:00Z",
+   "erddapNewest": "2026-12-08T12:36:00Z",
+   "state": "no_data",
+   "coverage": 0.0,
+   "lastData": "2026-12-08T12:35:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-03"
+   "since": "2026-12-08"
   },
   {
    "id": "RS03AXPS-SF03A-4F-PCO2WA301",
@@ -1508,12 +1402,6 @@
    "site": "axial-seamount-base",
    "method": "nereus",
    "gap": 900,
-   "note": {
-    "title": "03A Shallow Profiler daily profiles reduced",
-    "message": "The 03A shallow profiler system's number of daily scheduled profiles has been reduced from 9 to 4 to extend the operational life of the system in its second year of deployment. The profiles that will still be executed begin at the following UTC times: 0301 (normal), 0726(stepped), 1606(normal), and 2046(stepped).",
-    "category": "NOTE",
-    "startedAt": "2026-08-31T20:13:16+00:00"
-   },
    "source": "OOI ERDDAP",
    "erddapNewest": "2026-07-08T10:17:00Z",
    "state": "no_data",
@@ -1533,17 +1421,15 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-07T12:18:00Z",
-   "state": "ok",
-   "coverage": 1.0,
-   "longestGapMin": 0,
-   "lastData": "2026-12-07T12:18:00Z",
-   "checkedTo": "2026-12-07T12:18:00Z",
+   "erddapNewest": "2026-12-08T12:42:00Z",
+   "state": "no_data",
+   "coverage": 0.0,
+   "lastData": "2026-12-08T12:41:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-11-15"
+   "since": "2026-12-08"
   },
   {
    "id": "RS03ECAL-MJ03E-06-BOTPTA302",
@@ -1571,17 +1457,15 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-07T12:19:00Z",
-   "state": "ok",
-   "coverage": 1.0,
-   "longestGapMin": 0,
-   "lastData": "2026-12-07T12:19:00Z",
-   "checkedTo": "2026-12-07T12:19:00Z",
+   "erddapNewest": "2026-12-08T12:43:00Z",
+   "state": "no_data",
+   "coverage": 0.0,
+   "lastData": "2026-12-08T12:42:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-01"
+   "since": "2026-12-08"
   },
   {
    "id": "RS03INT1-MJ03C-05-CAMDSB303",
@@ -1590,12 +1474,6 @@
    "site": "axial-seamount-international-district",
    "method": "nereus",
    "gap": 180,
-   "note": {
-    "title": "Update Rayfin ROM",
-    "message": "Update Rayfin ROM version from v.4.4.0.2 to v.4.8.2.1 in order to improve focus. Power cycle after update to make firmware version detectable. Update scripts with new focus value.",
-    "category": "NOTE",
-    "startedAt": "2026-09-08T18:19:00+00:00"
-   },
    "state": "failed",
    "detail": "Nereus unreachable",
    "since": "2026-11-25"
@@ -1608,17 +1486,15 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-07T12:21:00Z",
-   "state": "ok",
-   "coverage": 1.0,
-   "longestGapMin": 0,
-   "lastData": "2026-12-07T12:21:00Z",
-   "checkedTo": "2026-12-07T12:21:00Z",
+   "erddapNewest": "2026-12-08T12:44:00Z",
+   "state": "no_data",
+   "coverage": 0.0,
+   "lastData": "2026-12-08T12:43:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-01"
+   "since": "2026-12-08"
   },
   {
    "id": "RS03INT1-MJ03C-09-TRHPHA302",
@@ -1628,17 +1504,15 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-07T12:21:00Z",
-   "state": "ok",
-   "coverage": 1.0,
-   "longestGapMin": 0,
-   "lastData": "2026-12-07T12:21:00Z",
-   "checkedTo": "2026-12-07T12:21:00Z",
+   "erddapNewest": "2026-12-08T12:44:00Z",
+   "state": "no_data",
+   "coverage": 0.0,
+   "lastData": "2026-12-08T12:43:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-11-15"
+   "since": "2026-12-08"
   },
   {
    "id": "RS03INT1-MJ03C-10-TRHPHA301",
@@ -1648,17 +1522,15 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-07T12:21:00Z",
-   "state": "ok",
-   "coverage": 1.0,
-   "longestGapMin": 0,
-   "lastData": "2026-12-07T12:21:00Z",
-   "checkedTo": "2026-12-07T12:21:00Z",
+   "erddapNewest": "2026-12-08T12:45:00Z",
+   "state": "no_data",
+   "coverage": 0.0,
+   "lastData": "2026-12-08T12:44:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-11-15"
+   "since": "2026-12-08"
   },
   {
    "id": "RS03INT2-MJ03D-06-BOTPTA303",
@@ -1704,17 +1576,15 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-07T12:23:00Z",
-   "state": "ok",
-   "coverage": 1.0,
-   "longestGapMin": 0,
-   "lastData": "2026-12-07T12:23:00Z",
-   "checkedTo": "2026-12-07T12:23:00Z",
+   "erddapNewest": "2026-12-08T12:47:00Z",
+   "state": "no_data",
+   "coverage": 0.0,
+   "lastData": "2026-12-08T12:46:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-11-15"
+   "since": "2026-12-08"
   },
   {
    "id": "CE04OSBP-LJ01C-05-ADCPSI103",
@@ -1735,15 +1605,17 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-07T03:29:00Z",
-   "state": "no_data",
-   "coverage": 0.0,
-   "lastData": "2026-12-07T03:28:00Z",
+   "erddapNewest": "2026-12-09T03:27:00Z",
+   "state": "ok",
+   "coverage": 1.0,
+   "longestGapMin": 0,
+   "lastData": "2026-12-09T03:27:00Z",
+   "checkedTo": "2026-12-09T03:27:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-07"
+   "since": "2026-12-08"
   },
   {
    "id": "CE04OSBP-LJ01C-06-DOSTAD108",
@@ -1753,15 +1625,17 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-07T03:31:00Z",
-   "state": "no_data",
-   "coverage": 0.0,
-   "lastData": "2026-12-07T03:30:00Z",
+   "erddapNewest": "2026-12-09T03:29:00Z",
+   "state": "ok",
+   "coverage": 1.0,
+   "longestGapMin": 0,
+   "lastData": "2026-12-09T03:29:00Z",
+   "checkedTo": "2026-12-09T03:29:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-07"
+   "since": "2026-12-08"
   },
   {
    "id": "CE04OSBP-LJ01C-07-VEL3DC107",
@@ -1800,15 +1674,17 @@
    "method": "nereus",
    "gap": 240,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-07T03:05:00Z",
-   "state": "no_data",
-   "coverage": 0.0,
-   "lastData": "2026-12-07T02:05:00Z",
+   "erddapNewest": "2026-12-09T03:05:00Z",
+   "state": "ok",
+   "coverage": 0.159,
+   "longestGapMin": 110,
+   "lastData": "2026-12-09T03:05:00Z",
+   "checkedTo": "2026-12-09T03:05:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-07"
+   "since": "2026-12-08"
   },
   {
    "id": "CE04OSBP-LJ01C-10-PHSEND107",
@@ -1818,15 +1694,17 @@
    "method": "nereus",
    "gap": 240,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-07T03:00:00Z",
-   "state": "no_data",
-   "coverage": 0.0,
-   "lastData": "2026-12-07T02:00:00Z",
+   "erddapNewest": "2026-12-09T03:00:00Z",
+   "state": "ok",
+   "coverage": 0.166,
+   "longestGapMin": 50,
+   "lastData": "2026-12-09T02:10:00Z",
+   "checkedTo": "2026-12-09T03:00:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-07"
+   "since": "2026-12-08"
   },
   {
    "id": "CE04OSBP-LV01C-06-CAMDSB106",
@@ -1858,15 +1736,17 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-07T03:35:00Z",
-   "state": "no_data",
-   "coverage": 0.0,
-   "lastData": "2026-12-07T03:34:00Z",
+   "erddapNewest": "2026-12-09T03:32:00Z",
+   "state": "ok",
+   "coverage": 1.0,
+   "longestGapMin": 0,
+   "lastData": "2026-12-09T03:32:00Z",
+   "checkedTo": "2026-12-09T03:32:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-07"
+   "since": "2026-12-08"
   },
   {
    "id": "CE04OSPS-PC01B-4A-DOSTAD109",
@@ -1894,15 +1774,17 @@
    "method": "nereus",
    "gap": 240,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-07T03:32:00Z",
-   "state": "no_data",
-   "coverage": 0.0,
-   "lastData": "2026-12-07T03:17:00Z",
+   "erddapNewest": "2026-12-09T03:17:00Z",
+   "state": "ok",
+   "coverage": 0.669,
+   "longestGapMin": 10,
+   "lastData": "2026-12-09T03:17:00Z",
+   "checkedTo": "2026-12-09T03:17:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-07"
+   "since": "2026-12-08"
   },
   {
    "id": "CE04OSPS-PC01B-4D-PCO2WA105",
@@ -1912,7 +1794,7 @@
    "method": "nereus",
    "gap": 240,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-08T03:05:00Z",
+   "erddapNewest": "2026-12-09T03:05:00Z",
    "state": "no_data",
    "coverage": 0.0,
    "lastData": "2026-12-06T03:05:00Z",
@@ -1942,15 +1824,17 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-07T03:14:00Z",
-   "state": "no_data",
-   "coverage": 0.0,
-   "lastData": "2026-12-07T03:13:00Z",
+   "erddapNewest": "2026-12-09T03:13:00Z",
+   "state": "ok",
+   "coverage": 1.0,
+   "longestGapMin": 0,
+   "lastData": "2026-12-09T03:13:00Z",
+   "checkedTo": "2026-12-09T03:13:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-07"
+   "since": "2026-12-08"
   },
   {
    "id": "CE02SHBP-LJ01D-06-DOSTAD106",
@@ -1961,16 +1845,14 @@
    "gap": 60,
    "source": "OOI ERDDAP",
    "erddapNewest": "2026-12-08T03:13:00Z",
-   "state": "ok",
-   "coverage": 1.0,
-   "longestGapMin": 0,
-   "lastData": "2026-12-08T03:13:00Z",
-   "checkedTo": "2026-12-08T03:13:00Z",
+   "state": "no_data",
+   "coverage": 0.0,
+   "lastData": "2026-12-08T03:12:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-06"
+   "since": "2026-12-08"
   },
   {
    "id": "CE02SHBP-LJ01D-07-VEL3DC108",
@@ -2009,12 +1891,12 @@
    "method": "nereus",
    "gap": 240,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-08T03:05:00Z",
+   "erddapNewest": "2026-12-09T03:05:00Z",
    "state": "ok",
-   "coverage": 0.159,
-   "longestGapMin": 110,
-   "lastData": "2026-12-08T03:05:00Z",
-   "checkedTo": "2026-12-08T03:05:00Z",
+   "coverage": 0.171,
+   "longestGapMin": 50,
+   "lastData": "2026-12-09T03:05:00Z",
+   "checkedTo": "2026-12-09T03:05:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
@@ -2029,12 +1911,12 @@
    "method": "nereus",
    "gap": 240,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-08T02:57:00Z",
+   "erddapNewest": "2026-12-09T02:57:00Z",
    "state": "ok",
    "coverage": 0.667,
    "longestGapMin": 10,
-   "lastData": "2026-12-08T02:57:00Z",
-   "checkedTo": "2026-12-08T02:57:00Z",
+   "lastData": "2026-12-09T02:57:00Z",
+   "checkedTo": "2026-12-09T02:57:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
@@ -2129,15 +2011,15 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-07T11:47:00Z",
+   "erddapNewest": "2026-12-08T12:13:00Z",
    "state": "no_data",
    "coverage": 0.0,
-   "lastData": "2026-12-07T11:46:00Z",
+   "lastData": "2026-12-08T12:12:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-07"
+   "since": "2026-12-08"
   },
   {
    "id": "RS01SBPS-PC01A-4B-PHSENA102",
@@ -2147,15 +2029,15 @@
    "method": "nereus",
    "gap": 240,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-07T11:00:00Z",
+   "erddapNewest": "2026-12-08T12:00:00Z",
    "state": "no_data",
    "coverage": 0.0,
-   "lastData": "2026-12-07T10:00:00Z",
+   "lastData": "2026-12-08T11:00:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-07"
+   "since": "2026-12-08"
   },
   {
    "id": "RS01SBPS-PC01A-4C-FLORDD103",
@@ -2165,15 +2047,15 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-07T11:47:00Z",
+   "erddapNewest": "2026-12-08T12:12:00Z",
    "state": "no_data",
    "coverage": 0.0,
-   "lastData": "2026-12-07T11:46:00Z",
+   "lastData": "2026-12-08T12:11:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-07"
+   "since": "2026-12-08"
   },
   {
    "id": "RS01SLBS-LJ01A-05-HPIESA101",
@@ -2183,15 +2065,15 @@
    "method": "nereus",
    "gap": 240,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-07T11:51:00Z",
+   "erddapNewest": "2026-12-08T12:11:00Z",
    "state": "no_data",
    "coverage": 0.0,
-   "lastData": "2026-12-07T11:41:00Z",
+   "lastData": "2026-12-08T12:01:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-07"
+   "since": "2026-12-08"
   },
   {
    "id": "RS01SLBS-LJ01A-10-ADCPTE101",
@@ -2211,12 +2093,6 @@
    "site": "oregon-slope-base-seafloor",
    "method": "nereus",
    "gap": 120,
-   "note": {
-    "title": "Slope Base OPTAA offline again",
-    "message": "Looks like the port fault may be back on OPTAAC103 at Slope Base. Needs a reset.",
-    "category": "PORT_FAULT",
-    "startedAt": "2026-10-04T12:03:00+00:00"
-   },
    "state": "failed",
    "detail": "Nereus unreachable",
    "since": "2026-11-25"
@@ -2229,15 +2105,15 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-07T11:51:00Z",
+   "erddapNewest": "2026-12-08T12:17:00Z",
    "state": "no_data",
    "coverage": 0.0,
-   "lastData": "2026-12-07T11:50:00Z",
+   "lastData": "2026-12-08T12:16:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-07"
+   "since": "2026-12-08"
   },
   {
    "id": "RS01SLBS-LJ01A-12-DOSTAD101",
@@ -2247,15 +2123,15 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-07T11:52:00Z",
+   "erddapNewest": "2026-12-08T12:18:00Z",
    "state": "no_data",
    "coverage": 0.0,
-   "lastData": "2026-12-07T11:51:00Z",
+   "lastData": "2026-12-08T12:17:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-07"
+   "since": "2026-12-08"
   },
   {
    "id": "RS01SLBS-MJ01A-06-PRESTA101",
@@ -2265,15 +2141,15 @@
    "method": "nereus",
    "gap": 30,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-07T11:52:00Z",
+   "erddapNewest": "2026-12-08T12:17:00Z",
    "state": "no_data",
    "coverage": 0.0,
-   "lastData": "2026-12-07T11:51:00Z",
+   "lastData": "2026-12-08T12:16:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-07"
+   "since": "2026-12-08"
   },
   {
    "id": "RS01SLBS-MJ01A-12-VEL3DB101",
@@ -2283,15 +2159,15 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-07T11:54:00Z",
+   "erddapNewest": "2026-12-08T12:19:00Z",
    "state": "no_data",
    "coverage": 0.0,
-   "lastData": "2026-12-07T11:53:00Z",
+   "lastData": "2026-12-08T12:18:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-07"
+   "since": "2026-12-08"
   },
   {
    "id": "RS01SUM1-LJ01B-09-PRESTB102",
@@ -2301,17 +2177,15 @@
    "method": "nereus",
    "gap": 30,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-07T11:56:00Z",
-   "state": "ok",
-   "coverage": 1.0,
-   "longestGapMin": 0,
-   "lastData": "2026-12-07T11:56:00Z",
-   "checkedTo": "2026-12-07T11:56:00Z",
+   "erddapNewest": "2026-12-08T12:21:00Z",
+   "state": "no_data",
+   "coverage": 0.0,
+   "lastData": "2026-12-08T12:20:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-11-15"
+   "since": "2026-12-08"
   },
   {
    "id": "RS01SUM1-LJ01B-12-VEL3DB104",
@@ -2321,17 +2195,15 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-07T11:56:00Z",
-   "state": "ok",
-   "coverage": 1.0,
-   "longestGapMin": 0,
-   "lastData": "2026-12-07T11:56:00Z",
-   "checkedTo": "2026-12-07T11:56:00Z",
+   "erddapNewest": "2026-12-08T12:21:00Z",
+   "state": "no_data",
+   "coverage": 0.0,
+   "lastData": "2026-12-08T12:20:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-11-15"
+   "since": "2026-12-08"
   },
   {
    "id": "RS01SUM2-MJ01B-05-CAMDSB103",
@@ -2340,12 +2212,6 @@
    "site": "southern-hydrate-ridge-summit-2",
    "method": "nereus",
    "gap": 180,
-   "note": {
-    "title": "Hydrate Ridge Camera - Fallen Down?",
-    "message": "Camera no longer taking images of seafloor scene. Suspect it fell down. It now seems to be pointed upward in the water column (can see fish bellies swimming by) and is unable to pan/tilt.",
-    "category": "NOTE",
-    "startedAt": "2026-10-29T12:30:00+00:00"
-   },
    "state": "failed",
    "detail": "Nereus unreachable",
    "since": "2026-11-25"
@@ -2390,12 +2256,6 @@
    "site": "oregon-offshore-cabled-shallow-profiler-mooring",
    "method": "none",
    "gap": 360,
-   "note": {
-    "title": "SF01B and instruments set to offline",
-    "message": "setting instruments to offline to reflect accurate state of the system.",
-    "category": "NOTE",
-    "startedAt": "2026-08-04T22:52:15+00:00"
-   },
    "state": "unchecked",
    "detail": "no public data check (QA/QC plots only)",
    "since": "2026-11-15"
@@ -2432,7 +2292,7 @@
    "state": "ok",
    "coverage": 0.976,
    "longestGapMin": 34,
-   "lastData": "2026-12-08T11:21:00Z",
+   "lastData": "2026-12-09T12:21:00Z",
    "source": "PI data portal",
    "gauges": [
     {
@@ -2440,14 +2300,14 @@
      "state": "ok",
      "coverage": 0.976,
      "longestGapMin": 34,
-     "lastData": "2026-12-08T11:21:00Z"
+     "lastData": "2026-12-09T12:21:00Z"
     },
     {
      "gauge": "PARO2",
      "state": "ok",
      "coverage": 0.976,
      "longestGapMin": 34,
-     "lastData": "2026-12-08T11:21:00Z"
+     "lastData": "2026-12-09T12:21:00Z"
     }
    ],
    "since": "2026-11-15"
