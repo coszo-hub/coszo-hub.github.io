@@ -1,15 +1,15 @@
 {
- "from": "2026-12-08T12:55:00Z",
- "to": "2026-12-09T12:55:00Z",
- "day": "2026-12-09",
- "generatedAt": "2026-12-09T13:06:06Z",
+ "from": "2026-12-09T15:27:00Z",
+ "to": "2026-12-10T15:27:00Z",
+ "day": "2026-12-10",
+ "generatedAt": "2026-12-10T15:37:00Z",
  "axial200Hz": "Navy Diversion",
  "counts": {
   "diverted": 24,
   "unchecked": 6,
-  "no_data": 58,
-  "failed": 21,
-  "ok": 10
+  "no_data": 43,
+  "ok": 25,
+  "failed": 21
  },
  "sensors": [
   {
@@ -21,18 +21,11 @@
    "gap": 10,
    "coverage": 1.0,
    "longestGapMin": 0,
-   "lastData": "2026-12-09T12:55:00Z",
+   "lastData": "2026-12-10T15:27:00Z",
    "highRate": {
     "channel": "EHZ",
     "hoursProbed": 24,
     "hoursMissing": [
-     0,
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
      7,
      8,
      9,
@@ -65,18 +58,14 @@
    "gap": 10,
    "coverage": 1.0,
    "longestGapMin": 0,
-   "lastData": "2026-12-09T12:55:00Z",
+   "lastData": "2026-12-10T15:27:00Z",
    "highRate": {
     "channel": "EHZ",
     "hoursProbed": 24,
     "hoursMissing": [
-     0,
      1,
-     2,
      3,
-     4,
      5,
-     6,
      7,
      8,
      9,
@@ -109,18 +98,11 @@
    "gap": 30,
    "coverage": 1.0,
    "longestGapMin": 0,
-   "lastData": "2026-12-09T12:55:00Z",
+   "lastData": "2026-12-10T15:27:00Z",
    "highRate": {
     "channel": "HDH",
     "hoursProbed": 24,
     "hoursMissing": [
-     0,
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
      7,
      8,
      9,
@@ -153,18 +135,13 @@
    "gap": 10,
    "coverage": 1.0,
    "longestGapMin": 0,
-   "lastData": "2026-12-09T12:55:00Z",
+   "lastData": "2026-12-10T15:27:00Z",
    "highRate": {
     "channel": "HHZ",
     "hoursProbed": 24,
     "hoursMissing": [
-     0,
-     1,
      2,
-     3,
      4,
-     5,
-     6,
      7,
      8,
      9,
@@ -197,18 +174,11 @@
    "gap": 10,
    "coverage": 1.0,
    "longestGapMin": 0,
-   "lastData": "2026-12-09T12:55:00Z",
+   "lastData": "2026-12-10T15:27:00Z",
    "highRate": {
     "channel": "HHZ",
     "hoursProbed": 24,
     "hoursMissing": [
-     0,
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
      7,
      8,
      9,
@@ -252,17 +222,12 @@
    "gap": 30,
    "coverage": 1.0,
    "longestGapMin": 0,
-   "lastData": "2026-12-09T12:55:00Z",
+   "lastData": "2026-12-10T15:27:00Z",
    "highRate": {
     "channel": "HDH",
     "hoursProbed": 24,
     "hoursMissing": [
-     0,
-     1,
-     2,
-     3,
      4,
-     5,
      6,
      7,
      8,
@@ -296,18 +261,11 @@
    "gap": 10,
    "coverage": 1.0,
    "longestGapMin": 0,
-   "lastData": "2026-12-09T12:55:00Z",
+   "lastData": "2026-12-10T15:27:00Z",
    "highRate": {
     "channel": "EHZ",
     "hoursProbed": 24,
     "hoursMissing": [
-     0,
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
      7,
      8,
      9,
@@ -340,18 +298,11 @@
    "gap": 10,
    "coverage": 1.0,
    "longestGapMin": 0,
-   "lastData": "2026-12-09T12:55:00Z",
+   "lastData": "2026-12-10T15:27:00Z",
    "highRate": {
     "channel": "HHZ",
     "hoursProbed": 24,
     "hoursMissing": [
-     0,
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
      7,
      8,
      9,
@@ -384,18 +335,13 @@
    "gap": 30,
    "coverage": 1.0,
    "longestGapMin": 0,
-   "lastData": "2026-12-09T12:55:00Z",
+   "lastData": "2026-12-10T15:27:00Z",
    "highRate": {
     "channel": "HDH",
     "hoursProbed": 24,
     "hoursMissing": [
-     0,
-     1,
-     2,
      3,
      4,
-     5,
-     6,
      7,
      8,
      9,
@@ -428,16 +374,11 @@
    "gap": 10,
    "coverage": 1.0,
    "longestGapMin": 0,
-   "lastData": "2026-12-09T12:55:00Z",
+   "lastData": "2026-12-10T15:27:00Z",
    "highRate": {
     "channel": "EHZ",
     "hoursProbed": 24,
     "hoursMissing": [
-     0,
-     1,
-     2,
-     3,
-     4,
      5,
      6,
      7,
@@ -472,18 +413,13 @@
    "gap": 10,
    "coverage": 1.0,
    "longestGapMin": 0,
-   "lastData": "2026-12-09T12:55:00Z",
+   "lastData": "2026-12-10T15:27:00Z",
    "highRate": {
     "channel": "EHZ",
     "hoursProbed": 24,
     "hoursMissing": [
-     0,
      1,
-     2,
      3,
-     4,
-     5,
-     6,
      7,
      8,
      9,
@@ -516,18 +452,11 @@
    "gap": 10,
    "coverage": 1.0,
    "longestGapMin": 0,
-   "lastData": "2026-12-09T12:55:00Z",
+   "lastData": "2026-12-10T15:27:00Z",
    "highRate": {
     "channel": "HHZ",
     "hoursProbed": 24,
     "hoursMissing": [
-     0,
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
      7,
      8,
      9,
@@ -560,18 +489,12 @@
    "gap": 30,
    "coverage": 1.0,
    "longestGapMin": 0,
-   "lastData": "2026-12-09T12:55:00Z",
+   "lastData": "2026-12-10T15:27:00Z",
    "highRate": {
     "channel": "HDH",
     "hoursProbed": 24,
     "hoursMissing": [
-     0,
-     1,
-     2,
-     3,
      4,
-     5,
-     6,
      7,
      8,
      9,
@@ -604,18 +527,11 @@
    "gap": 30,
    "coverage": 1.0,
    "longestGapMin": 0,
-   "lastData": "2026-12-09T12:55:00Z",
+   "lastData": "2026-12-10T15:27:00Z",
    "highRate": {
     "channel": "HDH",
     "hoursProbed": 24,
     "hoursMissing": [
-     0,
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
      7,
      8,
      9,
@@ -648,18 +564,13 @@
    "gap": 10,
    "coverage": 1.0,
    "longestGapMin": 0,
-   "lastData": "2026-12-09T12:55:00Z",
+   "lastData": "2026-12-10T15:27:00Z",
    "highRate": {
     "channel": "EHZ",
     "hoursProbed": 24,
     "hoursMissing": [
-     0,
      1,
-     2,
-     3,
-     4,
      5,
-     6,
      7,
      8,
      9,
@@ -692,18 +603,12 @@
    "gap": 10,
    "coverage": 1.0,
    "longestGapMin": 0,
-   "lastData": "2026-12-09T12:55:00Z",
+   "lastData": "2026-12-10T15:27:00Z",
    "highRate": {
     "channel": "HHZ",
     "hoursProbed": 24,
     "hoursMissing": [
      0,
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
      7,
      8,
      9,
@@ -736,18 +641,13 @@
    "gap": 10,
    "coverage": 1.0,
    "longestGapMin": 0,
-   "lastData": "2026-12-09T12:55:00Z",
+   "lastData": "2026-12-10T15:27:00Z",
    "highRate": {
     "channel": "EHZ",
     "hoursProbed": 24,
     "hoursMissing": [
      0,
-     1,
-     2,
-     3,
      4,
-     5,
-     6,
      7,
      8,
      9,
@@ -780,18 +680,11 @@
    "gap": 10,
    "coverage": 1.0,
    "longestGapMin": 0,
-   "lastData": "2026-12-09T12:55:00Z",
+   "lastData": "2026-12-10T15:27:00Z",
    "highRate": {
     "channel": "EHZ",
     "hoursProbed": 24,
     "hoursMissing": [
-     0,
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
      7,
      8,
      9,
@@ -823,7 +716,7 @@
    "method": "erddap",
    "gap": 30,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-08T12:41:00Z",
+   "erddapNewest": "2026-12-09T12:17:00Z",
    "state": "no_data",
    "coverage": 0.0,
    "lastData": "2026-10-28T22:38:00Z",
@@ -977,15 +870,17 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-08T12:25:00Z",
-   "state": "no_data",
-   "coverage": 0.0,
-   "lastData": "2026-12-08T12:24:00Z",
+   "erddapNewest": "2026-12-10T11:40:00Z",
+   "state": "ok",
+   "coverage": 1.0,
+   "longestGapMin": 0,
+   "lastData": "2026-12-10T11:40:00Z",
+   "checkedTo": "2026-12-10T11:40:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-08"
+   "since": "2026-12-09"
   },
   {
    "id": "RS03ASHS-MJ03B-09-BOTPTA304",
@@ -995,15 +890,15 @@
    "method": "nereus",
    "gap": 30,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-08T12:25:00Z",
+   "erddapNewest": "2026-12-09T12:02:00Z",
    "state": "no_data",
    "coverage": 0.0,
-   "lastData": "2026-12-08T12:24:00Z",
+   "lastData": "2026-12-09T12:01:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-08"
+   "since": "2026-12-09"
   },
   {
    "id": "RS03ASHS-MJ03B-10-CTDPFB304",
@@ -1013,15 +908,15 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-08T12:26:00Z",
+   "erddapNewest": "2026-12-09T12:02:00Z",
    "state": "no_data",
    "coverage": 0.0,
-   "lastData": "2026-12-08T12:25:00Z",
+   "lastData": "2026-12-09T12:01:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-08"
+   "since": "2026-12-09"
   },
   {
    "id": "RS03ASHS-PN03B-06-CAMHDA301",
@@ -1064,15 +959,15 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-08T12:29:00Z",
+   "erddapNewest": "2026-12-09T12:06:00Z",
    "state": "no_data",
    "coverage": 0.0,
-   "lastData": "2026-12-08T12:28:00Z",
+   "lastData": "2026-12-09T12:05:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-08"
+   "since": "2026-12-09"
   },
   {
    "id": "RS03AXBS-LJ03A-12-DOSTAD301",
@@ -1082,15 +977,17 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-08T12:27:00Z",
-   "state": "no_data",
-   "coverage": 0.0,
-   "lastData": "2026-12-08T12:26:00Z",
+   "erddapNewest": "2026-12-10T11:42:00Z",
+   "state": "ok",
+   "coverage": 1.0,
+   "longestGapMin": 0,
+   "lastData": "2026-12-10T11:42:00Z",
+   "checkedTo": "2026-12-10T11:42:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-08"
+   "since": "2026-12-09"
   },
   {
    "id": "RS03AXBS-MJ03A-06-PRESTA301",
@@ -1100,15 +997,17 @@
    "method": "nereus",
    "gap": 30,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-07T12:03:00Z",
-   "state": "no_data",
-   "coverage": 0.0,
-   "lastData": "2026-12-07T12:02:00Z",
+   "erddapNewest": "2026-12-10T11:43:00Z",
+   "state": "ok",
+   "coverage": 1.0,
+   "longestGapMin": 0,
+   "lastData": "2026-12-10T11:43:00Z",
+   "checkedTo": "2026-12-10T11:43:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-07"
+   "since": "2026-12-09"
   },
   {
    "id": "RS03AXBS-MJ03A-12-VEL3DB301",
@@ -1118,15 +1017,17 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-08T12:26:00Z",
-   "state": "no_data",
-   "coverage": 0.0,
-   "lastData": "2026-12-08T12:25:00Z",
+   "erddapNewest": "2026-12-10T11:41:00Z",
+   "state": "ok",
+   "coverage": 1.0,
+   "longestGapMin": 0,
+   "lastData": "2026-12-10T11:41:00Z",
+   "checkedTo": "2026-12-10T11:41:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-08"
+   "since": "2026-12-09"
   },
   {
    "id": "RS03AXPS-PC03A-05-ADCPTD302",
@@ -1176,15 +1077,15 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-08T12:38:00Z",
+   "erddapNewest": "2026-12-09T12:15:00Z",
    "state": "no_data",
    "coverage": 0.0,
-   "lastData": "2026-12-08T12:37:00Z",
+   "lastData": "2026-12-09T12:14:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-08"
+   "since": "2026-12-09"
   },
   {
    "id": "RS03AXPS-PC03A-4A-DOSTAD303",
@@ -1212,15 +1113,15 @@
    "method": "nereus",
    "gap": 240,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-08T12:00:00Z",
+   "erddapNewest": "2026-12-09T12:00:00Z",
    "state": "no_data",
    "coverage": 0.0,
-   "lastData": "2026-12-08T11:00:00Z",
+   "lastData": "2026-12-09T11:00:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-08"
+   "since": "2026-12-09"
   },
   {
    "id": "RS03AXPS-PC03A-4C-FLORDD303",
@@ -1230,15 +1131,17 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-08T12:39:00Z",
-   "state": "no_data",
-   "coverage": 0.0,
-   "lastData": "2026-12-08T12:38:00Z",
+   "erddapNewest": "2026-12-10T11:53:00Z",
+   "state": "ok",
+   "coverage": 1.0,
+   "longestGapMin": 0,
+   "lastData": "2026-12-10T11:53:00Z",
+   "checkedTo": "2026-12-10T11:53:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-08"
+   "since": "2026-12-09"
   },
   {
    "id": "RS03AXPS-SF03A-2A-CTDPFA302",
@@ -1248,15 +1151,15 @@
    "method": "nereus",
    "gap": 360,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-08T12:35:00Z",
+   "erddapNewest": "2026-12-09T12:12:00Z",
    "state": "no_data",
    "coverage": 0.0,
-   "lastData": "2026-12-08T12:34:00Z",
+   "lastData": "2026-12-09T12:11:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-08"
+   "since": "2026-12-09"
   },
   {
    "id": "RS03AXPS-SF03A-2A-DOFSTA302",
@@ -1266,15 +1169,17 @@
    "method": "nereus",
    "gap": 360,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-08T12:37:00Z",
-   "state": "no_data",
-   "coverage": 0.0,
-   "lastData": "2026-12-08T12:36:00Z",
+   "erddapNewest": "2026-12-10T11:51:00Z",
+   "state": "ok",
+   "coverage": 1.0,
+   "longestGapMin": 0,
+   "lastData": "2026-12-10T11:51:00Z",
+   "checkedTo": "2026-12-10T11:51:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-08"
+   "since": "2026-12-09"
   },
   {
    "id": "RS03AXPS-SF03A-2D-PHSENA301",
@@ -1284,15 +1189,17 @@
    "method": "nereus",
    "gap": 900,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-08T09:06:00Z",
-   "state": "no_data",
-   "coverage": 0.0,
-   "lastData": "2026-12-08T08:55:00Z",
+   "erddapNewest": "2026-12-10T10:10:00Z",
+   "state": "ok",
+   "coverage": 0.178,
+   "longestGapMin": 300,
+   "lastData": "2026-12-10T10:10:00Z",
+   "checkedTo": "2026-12-10T10:10:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-08"
+   "since": "2026-12-09"
   },
   {
    "id": "RS03AXPS-SF03A-3A-FLORTD301",
@@ -1302,15 +1209,15 @@
    "method": "nereus",
    "gap": 360,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-08T12:37:00Z",
+   "erddapNewest": "2026-12-09T12:14:00Z",
    "state": "no_data",
    "coverage": 0.0,
-   "lastData": "2026-12-08T12:36:00Z",
+   "lastData": "2026-12-09T12:13:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-08"
+   "since": "2026-12-09"
   },
   {
    "id": "RS03AXPS-SF03A-3B-OPTAAD301",
@@ -1331,15 +1238,15 @@
    "method": "nereus",
    "gap": 360,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-07T12:10:00Z",
+   "erddapNewest": "2026-12-09T12:11:00Z",
    "state": "no_data",
    "coverage": 0.0,
-   "lastData": "2026-12-07T12:09:00Z",
+   "lastData": "2026-12-09T12:10:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-07"
+   "since": "2026-12-09"
   },
   {
    "id": "RS03AXPS-SF03A-3D-SPKIRA301",
@@ -1367,15 +1274,17 @@
    "method": "nereus",
    "gap": 900,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-08T07:43:00Z",
-   "state": "no_data",
-   "coverage": 0.0,
-   "lastData": "2026-12-08T07:42:00Z",
+   "erddapNewest": "2026-12-10T07:45:00Z",
+   "state": "ok",
+   "coverage": 0.015,
+   "longestGapMin": 630,
+   "lastData": "2026-12-10T07:45:00Z",
+   "checkedTo": "2026-12-10T07:45:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-08"
+   "since": "2026-12-09"
   },
   {
    "id": "RS03AXPS-SF03A-4B-VELPTD302",
@@ -1385,15 +1294,15 @@
    "method": "nereus",
    "gap": 360,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-08T12:36:00Z",
+   "erddapNewest": "2026-12-09T12:13:00Z",
    "state": "no_data",
    "coverage": 0.0,
-   "lastData": "2026-12-08T12:35:00Z",
+   "lastData": "2026-12-09T12:12:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-08"
+   "since": "2026-12-09"
   },
   {
    "id": "RS03AXPS-SF03A-4F-PCO2WA301",
@@ -1421,15 +1330,15 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-08T12:42:00Z",
+   "erddapNewest": "2026-12-09T12:18:00Z",
    "state": "no_data",
    "coverage": 0.0,
-   "lastData": "2026-12-08T12:41:00Z",
+   "lastData": "2026-12-09T12:17:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-08"
+   "since": "2026-12-09"
   },
   {
    "id": "RS03ECAL-MJ03E-06-BOTPTA302",
@@ -1457,15 +1366,17 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-08T12:43:00Z",
-   "state": "no_data",
-   "coverage": 0.0,
-   "lastData": "2026-12-08T12:42:00Z",
+   "erddapNewest": "2026-12-10T11:58:00Z",
+   "state": "ok",
+   "coverage": 1.0,
+   "longestGapMin": 0,
+   "lastData": "2026-12-10T11:58:00Z",
+   "checkedTo": "2026-12-10T11:58:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-08"
+   "since": "2026-12-09"
   },
   {
    "id": "RS03INT1-MJ03C-05-CAMDSB303",
@@ -1486,15 +1397,17 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-08T12:44:00Z",
-   "state": "no_data",
-   "coverage": 0.0,
-   "lastData": "2026-12-08T12:43:00Z",
+   "erddapNewest": "2026-12-10T11:59:00Z",
+   "state": "ok",
+   "coverage": 1.0,
+   "longestGapMin": 0,
+   "lastData": "2026-12-10T11:59:00Z",
+   "checkedTo": "2026-12-10T11:59:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-08"
+   "since": "2026-12-09"
   },
   {
    "id": "RS03INT1-MJ03C-09-TRHPHA302",
@@ -1504,15 +1417,15 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-08T12:44:00Z",
+   "erddapNewest": "2026-12-09T12:21:00Z",
    "state": "no_data",
    "coverage": 0.0,
-   "lastData": "2026-12-08T12:43:00Z",
+   "lastData": "2026-12-09T12:20:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-08"
+   "since": "2026-12-09"
   },
   {
    "id": "RS03INT1-MJ03C-10-TRHPHA301",
@@ -1522,15 +1435,15 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-08T12:45:00Z",
+   "erddapNewest": "2026-12-09T12:21:00Z",
    "state": "no_data",
    "coverage": 0.0,
-   "lastData": "2026-12-08T12:44:00Z",
+   "lastData": "2026-12-09T12:20:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-08"
+   "since": "2026-12-09"
   },
   {
    "id": "RS03INT2-MJ03D-06-BOTPTA303",
@@ -1576,15 +1489,15 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-08T12:47:00Z",
+   "erddapNewest": "2026-12-09T12:23:00Z",
    "state": "no_data",
    "coverage": 0.0,
-   "lastData": "2026-12-08T12:46:00Z",
+   "lastData": "2026-12-09T12:22:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-08"
+   "since": "2026-12-09"
   },
   {
    "id": "CE04OSBP-LJ01C-05-ADCPSI103",
@@ -1605,12 +1518,12 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-09T03:27:00Z",
+   "erddapNewest": "2026-12-10T03:27:00Z",
    "state": "ok",
    "coverage": 1.0,
    "longestGapMin": 0,
-   "lastData": "2026-12-09T03:27:00Z",
-   "checkedTo": "2026-12-09T03:27:00Z",
+   "lastData": "2026-12-10T03:27:00Z",
+   "checkedTo": "2026-12-10T03:27:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
@@ -1625,12 +1538,12 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-09T03:29:00Z",
+   "erddapNewest": "2026-12-10T03:29:00Z",
    "state": "ok",
    "coverage": 1.0,
    "longestGapMin": 0,
-   "lastData": "2026-12-09T03:29:00Z",
-   "checkedTo": "2026-12-09T03:29:00Z",
+   "lastData": "2026-12-10T03:29:00Z",
+   "checkedTo": "2026-12-10T03:29:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
@@ -1674,12 +1587,12 @@
    "method": "nereus",
    "gap": 240,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-09T03:05:00Z",
+   "erddapNewest": "2026-12-10T03:05:00Z",
    "state": "ok",
-   "coverage": 0.159,
-   "longestGapMin": 110,
-   "lastData": "2026-12-09T03:05:00Z",
-   "checkedTo": "2026-12-09T03:05:00Z",
+   "coverage": 0.165,
+   "longestGapMin": 50,
+   "lastData": "2026-12-10T03:05:00Z",
+   "checkedTo": "2026-12-10T03:05:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
@@ -1694,12 +1607,12 @@
    "method": "nereus",
    "gap": 240,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-09T03:00:00Z",
+   "erddapNewest": "2026-12-10T03:00:00Z",
    "state": "ok",
-   "coverage": 0.166,
+   "coverage": 0.159,
    "longestGapMin": 50,
-   "lastData": "2026-12-09T02:10:00Z",
-   "checkedTo": "2026-12-09T03:00:00Z",
+   "lastData": "2026-12-10T02:10:00Z",
+   "checkedTo": "2026-12-10T03:00:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
@@ -1736,12 +1649,12 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-09T03:32:00Z",
+   "erddapNewest": "2026-12-10T03:33:00Z",
    "state": "ok",
    "coverage": 1.0,
    "longestGapMin": 0,
-   "lastData": "2026-12-09T03:32:00Z",
-   "checkedTo": "2026-12-09T03:32:00Z",
+   "lastData": "2026-12-10T03:33:00Z",
+   "checkedTo": "2026-12-10T03:33:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
@@ -1774,12 +1687,12 @@
    "method": "nereus",
    "gap": 240,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-09T03:17:00Z",
+   "erddapNewest": "2026-12-10T03:17:00Z",
    "state": "ok",
-   "coverage": 0.669,
+   "coverage": 0.672,
    "longestGapMin": 10,
-   "lastData": "2026-12-09T03:17:00Z",
-   "checkedTo": "2026-12-09T03:17:00Z",
+   "lastData": "2026-12-10T03:17:00Z",
+   "checkedTo": "2026-12-10T03:17:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
@@ -1794,7 +1707,7 @@
    "method": "nereus",
    "gap": 240,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-09T03:05:00Z",
+   "erddapNewest": "2026-12-10T03:05:00Z",
    "state": "no_data",
    "coverage": 0.0,
    "lastData": "2026-12-06T03:05:00Z",
@@ -1824,12 +1737,12 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-09T03:13:00Z",
+   "erddapNewest": "2026-12-10T03:13:00Z",
    "state": "ok",
    "coverage": 1.0,
    "longestGapMin": 0,
-   "lastData": "2026-12-09T03:13:00Z",
-   "checkedTo": "2026-12-09T03:13:00Z",
+   "lastData": "2026-12-10T03:13:00Z",
+   "checkedTo": "2026-12-10T03:13:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
@@ -1844,15 +1757,17 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-08T03:13:00Z",
-   "state": "no_data",
-   "coverage": 0.0,
-   "lastData": "2026-12-08T03:12:00Z",
+   "erddapNewest": "2026-12-10T03:12:00Z",
+   "state": "ok",
+   "coverage": 1.0,
+   "longestGapMin": 0,
+   "lastData": "2026-12-10T03:12:00Z",
+   "checkedTo": "2026-12-10T03:12:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-08"
+   "since": "2026-12-09"
   },
   {
    "id": "CE02SHBP-LJ01D-07-VEL3DC108",
@@ -1891,12 +1806,12 @@
    "method": "nereus",
    "gap": 240,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-09T03:05:00Z",
+   "erddapNewest": "2026-12-10T03:05:00Z",
    "state": "ok",
-   "coverage": 0.171,
+   "coverage": 0.165,
    "longestGapMin": 50,
-   "lastData": "2026-12-09T03:05:00Z",
-   "checkedTo": "2026-12-09T03:05:00Z",
+   "lastData": "2026-12-10T03:05:00Z",
+   "checkedTo": "2026-12-10T03:05:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
@@ -1911,12 +1826,12 @@
    "method": "nereus",
    "gap": 240,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-09T02:57:00Z",
+   "erddapNewest": "2026-12-10T02:57:00Z",
    "state": "ok",
    "coverage": 0.667,
    "longestGapMin": 10,
-   "lastData": "2026-12-09T02:57:00Z",
-   "checkedTo": "2026-12-09T02:57:00Z",
+   "lastData": "2026-12-10T02:57:00Z",
+   "checkedTo": "2026-12-10T02:57:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
@@ -2011,15 +1926,17 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-08T12:13:00Z",
-   "state": "no_data",
-   "coverage": 0.0,
-   "lastData": "2026-12-08T12:12:00Z",
+   "erddapNewest": "2026-12-10T11:28:00Z",
+   "state": "ok",
+   "coverage": 1.0,
+   "longestGapMin": 0,
+   "lastData": "2026-12-10T11:28:00Z",
+   "checkedTo": "2026-12-10T11:28:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-08"
+   "since": "2026-12-09"
   },
   {
    "id": "RS01SBPS-PC01A-4B-PHSENA102",
@@ -2029,15 +1946,17 @@
    "method": "nereus",
    "gap": 240,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-08T12:00:00Z",
-   "state": "no_data",
-   "coverage": 0.0,
-   "lastData": "2026-12-08T11:00:00Z",
+   "erddapNewest": "2026-12-10T11:00:00Z",
+   "state": "ok",
+   "coverage": 0.162,
+   "longestGapMin": 50,
+   "lastData": "2026-12-10T10:10:00Z",
+   "checkedTo": "2026-12-10T11:00:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-08"
+   "since": "2026-12-09"
   },
   {
    "id": "RS01SBPS-PC01A-4C-FLORDD103",
@@ -2047,15 +1966,17 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-08T12:12:00Z",
-   "state": "no_data",
-   "coverage": 0.0,
-   "lastData": "2026-12-08T12:11:00Z",
+   "erddapNewest": "2026-12-10T11:28:00Z",
+   "state": "ok",
+   "coverage": 1.0,
+   "longestGapMin": 0,
+   "lastData": "2026-12-10T11:28:00Z",
+   "checkedTo": "2026-12-10T11:28:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-08"
+   "since": "2026-12-09"
   },
   {
    "id": "RS01SLBS-LJ01A-05-HPIESA101",
@@ -2065,15 +1986,15 @@
    "method": "nereus",
    "gap": 240,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-08T12:11:00Z",
+   "erddapNewest": "2026-12-09T11:51:00Z",
    "state": "no_data",
    "coverage": 0.0,
-   "lastData": "2026-12-08T12:01:00Z",
+   "lastData": "2026-12-09T11:41:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-08"
+   "since": "2026-12-09"
   },
   {
    "id": "RS01SLBS-LJ01A-10-ADCPTE101",
@@ -2105,15 +2026,15 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-08T12:17:00Z",
+   "erddapNewest": "2026-12-09T11:54:00Z",
    "state": "no_data",
    "coverage": 0.0,
-   "lastData": "2026-12-08T12:16:00Z",
+   "lastData": "2026-12-09T11:53:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-08"
+   "since": "2026-12-09"
   },
   {
    "id": "RS01SLBS-LJ01A-12-DOSTAD101",
@@ -2123,15 +2044,15 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-08T12:18:00Z",
+   "erddapNewest": "2026-12-09T11:55:00Z",
    "state": "no_data",
    "coverage": 0.0,
-   "lastData": "2026-12-08T12:17:00Z",
+   "lastData": "2026-12-09T11:54:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-08"
+   "since": "2026-12-09"
   },
   {
    "id": "RS01SLBS-MJ01A-06-PRESTA101",
@@ -2141,15 +2062,15 @@
    "method": "nereus",
    "gap": 30,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-08T12:17:00Z",
+   "erddapNewest": "2026-12-09T11:54:00Z",
    "state": "no_data",
    "coverage": 0.0,
-   "lastData": "2026-12-08T12:16:00Z",
+   "lastData": "2026-12-09T11:53:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-08"
+   "since": "2026-12-09"
   },
   {
    "id": "RS01SLBS-MJ01A-12-VEL3DB101",
@@ -2159,15 +2080,15 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-08T12:19:00Z",
+   "erddapNewest": "2026-12-09T11:56:00Z",
    "state": "no_data",
    "coverage": 0.0,
-   "lastData": "2026-12-08T12:18:00Z",
+   "lastData": "2026-12-09T11:55:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-08"
+   "since": "2026-12-09"
   },
   {
    "id": "RS01SUM1-LJ01B-09-PRESTB102",
@@ -2177,15 +2098,17 @@
    "method": "nereus",
    "gap": 30,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-08T12:21:00Z",
-   "state": "no_data",
-   "coverage": 0.0,
-   "lastData": "2026-12-08T12:20:00Z",
+   "erddapNewest": "2026-12-10T11:36:00Z",
+   "state": "ok",
+   "coverage": 1.0,
+   "longestGapMin": 0,
+   "lastData": "2026-12-10T11:36:00Z",
+   "checkedTo": "2026-12-10T11:36:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-08"
+   "since": "2026-12-09"
   },
   {
    "id": "RS01SUM1-LJ01B-12-VEL3DB104",
@@ -2195,15 +2118,15 @@
    "method": "nereus",
    "gap": 60,
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-08T12:21:00Z",
+   "erddapNewest": "2026-12-09T11:58:00Z",
    "state": "no_data",
    "coverage": 0.0,
-   "lastData": "2026-12-08T12:20:00Z",
+   "lastData": "2026-12-09T11:57:00Z",
    "nereusCheck": {
     "state": "failed",
     "detail": "Nereus unreachable"
    },
-   "since": "2026-12-08"
+   "since": "2026-12-09"
   },
   {
    "id": "RS01SUM2-MJ01B-05-CAMDSB103",
@@ -2290,24 +2213,24 @@
    "method": "piweb",
    "gap": 120,
    "state": "ok",
-   "coverage": 0.976,
-   "longestGapMin": 34,
-   "lastData": "2026-12-09T12:21:00Z",
+   "coverage": 0.996,
+   "longestGapMin": 6,
+   "lastData": "2026-12-10T15:21:00Z",
    "source": "PI data portal",
    "gauges": [
     {
      "gauge": "PARO1",
      "state": "ok",
-     "coverage": 0.976,
-     "longestGapMin": 34,
-     "lastData": "2026-12-09T12:21:00Z"
+     "coverage": 0.996,
+     "longestGapMin": 6,
+     "lastData": "2026-12-10T15:21:00Z"
     },
     {
      "gauge": "PARO2",
      "state": "ok",
-     "coverage": 0.976,
-     "longestGapMin": 34,
-     "lastData": "2026-12-09T12:21:00Z"
+     "coverage": 0.996,
+     "longestGapMin": 6,
+     "lastData": "2026-12-10T15:21:00Z"
     }
    ],
    "since": "2026-11-15"
