@@ -6,6 +6,10 @@ name: Watcher
 # atlas/atlas/watch/latest.json, with a dated copy in atlas/atlas/watch/days/. The map's owl button shows it, its
 # "Operating" count and Ask Atlas read it. bin/watcher/ is copied from RCA-Atlas src/atlas_watch/ (check.py,
 # watchlist.json and the two Nereus query documents); edit them there.
+#
+# The daily run is on a UW machine (RCA-Atlas src/atlas_watch/run_on_vm.sh, by cron), which pushes the report here:
+# Nereus answers only inside UW's network, so GitHub's runners time out on it and fall back to ERDDAP, whose copy of
+# some instruments has stopped. This workflow is for a manual run when that machine is down; its report lacks Nereus.
 
 on:
   workflow_dispatch:
@@ -13,8 +17,6 @@ on:
       day:
         description: "a past UTC day to grade (YYYY-MM-DD); empty for the 24 hours to now"
         required: false
-  schedule:
-    - cron: "20 1 * * *"   # 01:20 UTC, once Nereus's hours for the day before are in
 
 permissions:
   contents: write
