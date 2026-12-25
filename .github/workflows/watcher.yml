@@ -1,6 +1,6 @@
 name: Watcher
 
-# The Cascadia Offshore Sensor Atlas's Watcher: once each UTC day, grades how every watched sensor recorded over the 24
+# The Cascadia Offshore Geophysical Sensor Atlas's Watcher: once each UTC day, grades how every watched sensor recorded over the 24
 # hours before (red: no sample in them; yellow: samples, but a gap longer than normal) from Nereus's hourly checks, OOI
 # ERDDAP, EarthScope's 8 Hz and 200 Hz seismic data, OOI's raw data server and the PI data portal, into
 # atlas/atlas/watch/latest.json, with a dated copy in atlas/atlas/watch/days/. The map's owl button shows it, its

@@ -592,7 +592,7 @@ INDEX_BODY = """
         </div>
       </div>
       <div class="cta-visual">
-        <a href="atlas/" class="cta-globe-link" aria-label="Explore the Cascadia Offshore Sensor Atlas">
+        <a href="atlas/" class="cta-globe-link" aria-label="Explore the Cascadia Offshore Geophysical Sensor Atlas">
         <svg viewBox="0 0 400 400">
           <defs>
             <radialGradient id="gg"><stop offset="0" stop-color="#1e7cab"/><stop offset="1" stop-color="#04182a"/></radialGradient>
