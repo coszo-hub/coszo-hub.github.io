@@ -1,8 +1,8 @@
 {
- "from": "2026-12-30T02:20:00Z",
- "to": "2026-12-31T02:20:00Z",
- "day": "2026-12-31",
- "generatedAt": "2026-12-31T02:26:27Z",
+ "from": "2026-12-31T02:20:00Z",
+ "to": "2027-01-01T02:20:00Z",
+ "day": "2027-01-01",
+ "generatedAt": "2027-01-01T02:25:14Z",
  "axial200Hz": "Navy Diversion",
  "counts": {
   "diverted": 24,
@@ -20,7 +20,7 @@
    "gap": 10,
    "coverage": 0.999,
    "longestGapMin": 1,
-   "lastData": "2026-12-31T02:19:02Z",
+   "lastData": "2027-01-01T02:18:34Z",
    "highRate": {
     "channel": "EHZ",
     "hoursProbed": 24,
@@ -64,7 +64,7 @@
    "gap": 10,
    "coverage": 0.999,
    "longestGapMin": 1,
-   "lastData": "2026-12-31T02:18:56Z",
+   "lastData": "2027-01-01T02:18:58Z",
    "highRate": {
     "channel": "EHZ",
     "hoursProbed": 24,
@@ -109,7 +109,7 @@
    "nereusStatus": "OPERATIONAL",
    "coverage": 0.999,
    "longestGapMin": 1,
-   "lastData": "2026-12-31T02:18:46Z",
+   "lastData": "2027-01-01T02:19:04Z",
    "highRate": {
     "channel": "HDH",
     "hoursProbed": 24,
@@ -153,7 +153,7 @@
    "gap": 10,
    "coverage": 0.999,
    "longestGapMin": 1,
-   "lastData": "2026-12-31T02:18:46Z",
+   "lastData": "2027-01-01T02:19:04Z",
    "highRate": {
     "channel": "HHZ",
     "hoursProbed": 24,
@@ -196,8 +196,8 @@
    "method": "earthscope",
    "gap": 10,
    "coverage": 0.999,
-   "longestGapMin": 1,
-   "lastData": "2026-12-31T02:18:45Z",
+   "longestGapMin": 2,
+   "lastData": "2027-01-01T02:18:27Z",
    "highRate": {
     "channel": "HHZ",
     "hoursProbed": 24,
@@ -252,8 +252,8 @@
    "gap": 30,
    "nereusStatus": "OPERATIONAL",
    "coverage": 0.999,
-   "longestGapMin": 1,
-   "lastData": "2026-12-31T02:18:45Z",
+   "longestGapMin": 2,
+   "lastData": "2027-01-01T02:18:27Z",
    "highRate": {
     "channel": "HDH",
     "hoursProbed": 24,
@@ -297,7 +297,7 @@
    "gap": 10,
    "coverage": 0.999,
    "longestGapMin": 2,
-   "lastData": "2026-12-31T02:18:23Z",
+   "lastData": "2027-01-01T02:18:24Z",
    "highRate": {
     "channel": "EHZ",
     "hoursProbed": 24,
@@ -341,7 +341,7 @@
    "gap": 10,
    "coverage": 0.999,
    "longestGapMin": 1,
-   "lastData": "2026-12-31T02:18:35Z",
+   "lastData": "2027-01-01T02:18:33Z",
    "highRate": {
     "channel": "HHZ",
     "hoursProbed": 24,
@@ -386,7 +386,7 @@
    "nereusStatus": "OPERATIONAL",
    "coverage": 1.0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "highRate": {
     "channel": "HDH",
     "hoursProbed": 24,
@@ -430,7 +430,7 @@
    "gap": 10,
    "coverage": 1.0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "highRate": {
     "channel": "EHZ",
     "hoursProbed": 24,
@@ -474,7 +474,7 @@
    "gap": 10,
    "coverage": 1.0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:19:50Z",
    "highRate": {
     "channel": "EHZ",
     "hoursProbed": 24,
@@ -518,7 +518,7 @@
    "gap": 10,
    "coverage": 1.0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:19:44Z",
    "highRate": {
     "channel": "HHZ",
     "hoursProbed": 24,
@@ -563,7 +563,7 @@
    "nereusStatus": "OPERATIONAL",
    "coverage": 1.0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "highRate": {
     "channel": "HDH",
     "hoursProbed": 24,
@@ -608,7 +608,7 @@
    "nereusStatus": "OPERATIONAL",
    "coverage": 1.0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "highRate": {
     "channel": "HDH",
     "hoursProbed": 24,
@@ -652,7 +652,7 @@
    "gap": 10,
    "coverage": 1.0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "highRate": {
     "channel": "EHZ",
     "hoursProbed": 24,
@@ -696,7 +696,7 @@
    "gap": 10,
    "coverage": 1.0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "highRate": {
     "channel": "HHZ",
     "hoursProbed": 24,
@@ -740,7 +740,7 @@
    "gap": 10,
    "coverage": 1.0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "highRate": {
     "channel": "EHZ",
     "hoursProbed": 24,
@@ -784,7 +784,7 @@
    "gap": 10,
    "coverage": 1.0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "highRate": {
     "channel": "EHZ",
     "hoursProbed": 24,
@@ -834,7 +834,7 @@
     "startedAt": "2026-10-28T22:39:00+00:00"
    },
    "source": "OOI ERDDAP",
-   "erddapNewest": "2026-12-30T12:27:00Z",
+   "erddapNewest": "2026-12-31T12:00:00Z",
    "state": "no_data",
    "coverage": 0.0,
    "lastData": "2026-10-28T22:38:00Z",
@@ -1057,15 +1057,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T12:11:00Z",
+    "erddapNewest": "2026-12-31T11:45:00Z",
     "state": "ok",
     "coverage": 1.0,
     "longestGapMin": 0,
-    "lastData": "2026-12-30T12:11:00Z",
-    "checkedTo": "2026-12-30T12:11:00Z"
+    "lastData": "2026-12-31T11:45:00Z",
+    "checkedTo": "2026-12-31T11:45:00Z"
    },
    "agree": true,
    "since": "2026-12-23"
@@ -1082,15 +1082,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T12:12:00Z",
+    "erddapNewest": "2026-12-31T11:46:00Z",
     "state": "ok",
     "coverage": 1.0,
     "longestGapMin": 0,
-    "lastData": "2026-12-30T12:12:00Z",
-    "checkedTo": "2026-12-30T12:12:00Z"
+    "lastData": "2026-12-31T11:46:00Z",
+    "checkedTo": "2026-12-31T11:46:00Z"
    },
    "agree": true,
    "since": "2026-12-23"
@@ -1107,15 +1107,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T12:12:00Z",
+    "erddapNewest": "2026-12-31T11:46:00Z",
     "state": "ok",
     "coverage": 1.0,
     "longestGapMin": 0,
-    "lastData": "2026-12-30T12:12:00Z",
-    "checkedTo": "2026-12-30T12:12:00Z"
+    "lastData": "2026-12-31T11:46:00Z",
+    "checkedTo": "2026-12-31T11:46:00Z"
    },
    "agree": true,
    "since": "2026-12-16"
@@ -1132,7 +1132,7 @@
    "hoursGood": 2,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T00:00:00Z",
+   "lastData": "2027-01-01T00:00:00Z",
    "state": "ok",
    "since": "2026-12-23"
   },
@@ -1148,7 +1148,7 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "since": "2026-12-23"
   },
@@ -1164,7 +1164,7 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "since": "2026-12-23"
   },
@@ -1180,15 +1180,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T12:16:00Z",
+    "erddapNewest": "2026-12-31T11:49:00Z",
     "state": "ok",
     "coverage": 1.0,
     "longestGapMin": 0,
-    "lastData": "2026-12-30T12:16:00Z",
-    "checkedTo": "2026-12-30T12:16:00Z"
+    "lastData": "2026-12-31T11:49:00Z",
+    "checkedTo": "2026-12-31T11:49:00Z"
    },
    "agree": true,
    "since": "2026-12-16"
@@ -1205,15 +1205,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T12:13:00Z",
+    "erddapNewest": "2026-12-31T11:47:00Z",
     "state": "ok",
     "coverage": 1.0,
     "longestGapMin": 0,
-    "lastData": "2026-12-30T12:13:00Z",
-    "checkedTo": "2026-12-30T12:13:00Z"
+    "lastData": "2026-12-31T11:47:00Z",
+    "checkedTo": "2026-12-31T11:47:00Z"
    },
    "agree": true,
    "since": "2026-12-23"
@@ -1230,15 +1230,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T12:14:00Z",
+    "erddapNewest": "2026-12-31T11:48:00Z",
     "state": "ok",
     "coverage": 1.0,
     "longestGapMin": 0,
-    "lastData": "2026-12-30T12:14:00Z",
-    "checkedTo": "2026-12-30T12:14:00Z"
+    "lastData": "2026-12-31T11:48:00Z",
+    "checkedTo": "2026-12-31T11:48:00Z"
    },
    "agree": true,
    "since": "2026-12-16"
@@ -1255,15 +1255,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T12:13:00Z",
+    "erddapNewest": "2026-12-31T11:46:00Z",
     "state": "ok",
     "coverage": 1.0,
     "longestGapMin": 0,
-    "lastData": "2026-12-30T12:13:00Z",
-    "checkedTo": "2026-12-30T12:13:00Z"
+    "lastData": "2026-12-31T11:46:00Z",
+    "checkedTo": "2026-12-31T11:46:00Z"
    },
    "agree": true,
    "since": "2026-12-20"
@@ -1280,7 +1280,7 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "since": "2026-12-23"
   },
@@ -1296,7 +1296,7 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
     "erddapNewest": "2025-12-09T00:59:00Z",
@@ -1319,7 +1319,7 @@
    "hoursGood": 2,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T00:00:00Z",
+   "lastData": "2027-01-01T00:00:00Z",
    "state": "ok",
    "since": "2026-12-23"
   },
@@ -1335,15 +1335,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T12:24:00Z",
+    "erddapNewest": "2026-12-31T11:57:00Z",
     "state": "ok",
     "coverage": 1.0,
     "longestGapMin": 0,
-    "lastData": "2026-12-30T12:24:00Z",
-    "checkedTo": "2026-12-30T12:24:00Z"
+    "lastData": "2026-12-31T11:57:00Z",
+    "checkedTo": "2026-12-31T11:57:00Z"
    },
    "agree": true,
    "since": "2026-12-23"
@@ -1360,7 +1360,7 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
     "erddapNewest": "2024-02-10T08:59:00Z",
@@ -1383,15 +1383,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T12:00:00Z",
+    "erddapNewest": "2026-12-31T11:00:00Z",
     "state": "ok",
-    "coverage": 0.155,
+    "coverage": 0.154,
     "longestGapMin": 50,
-    "lastData": "2026-12-30T11:10:00Z",
-    "checkedTo": "2026-12-30T12:00:00Z"
+    "lastData": "2026-12-31T10:10:00Z",
+    "checkedTo": "2026-12-31T11:00:00Z"
    },
    "agree": true,
    "since": "2026-12-23"
@@ -1408,15 +1408,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T12:25:00Z",
+    "erddapNewest": "2026-12-31T11:58:00Z",
     "state": "ok",
     "coverage": 1.0,
     "longestGapMin": 0,
-    "lastData": "2026-12-30T12:25:00Z",
-    "checkedTo": "2026-12-30T12:25:00Z"
+    "lastData": "2026-12-31T11:58:00Z",
+    "checkedTo": "2026-12-31T11:58:00Z"
    },
    "agree": true,
    "since": "2026-12-12"
@@ -1439,15 +1439,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T12:21:00Z",
+    "erddapNewest": "2026-12-31T11:54:00Z",
     "state": "ok",
     "coverage": 1.0,
     "longestGapMin": 0,
-    "lastData": "2026-12-30T12:21:00Z",
-    "checkedTo": "2026-12-30T12:21:00Z"
+    "lastData": "2026-12-31T11:54:00Z",
+    "checkedTo": "2026-12-31T11:54:00Z"
    },
    "agree": true,
    "since": "2026-12-15"
@@ -1470,15 +1470,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T12:23:00Z",
+    "erddapNewest": "2026-12-31T11:56:00Z",
     "state": "ok",
     "coverage": 1.0,
     "longestGapMin": 0,
-    "lastData": "2026-12-30T12:23:00Z",
-    "checkedTo": "2026-12-30T12:23:00Z"
+    "lastData": "2026-12-31T11:56:00Z",
+    "checkedTo": "2026-12-31T11:56:00Z"
    },
    "agree": true,
    "since": "2026-12-23"
@@ -1501,15 +1501,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T10:13:00Z",
+    "erddapNewest": "2026-12-31T09:57:00Z",
     "state": "ok",
-    "coverage": 0.218,
-    "longestGapMin": 240,
-    "lastData": "2026-12-30T10:13:00Z",
-    "checkedTo": "2026-12-30T10:13:00Z"
+    "coverage": 0.212,
+    "longestGapMin": 230,
+    "lastData": "2026-12-31T09:57:00Z",
+    "checkedTo": "2026-12-31T09:57:00Z"
    },
    "agree": true,
    "since": "2026-12-16"
@@ -1532,15 +1532,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T12:23:00Z",
+    "erddapNewest": "2026-12-31T11:56:00Z",
     "state": "ok",
     "coverage": 1.0,
     "longestGapMin": 0,
-    "lastData": "2026-12-30T12:23:00Z",
-    "checkedTo": "2026-12-30T12:23:00Z"
+    "lastData": "2026-12-31T11:56:00Z",
+    "checkedTo": "2026-12-31T11:56:00Z"
    },
    "agree": true,
    "since": "2026-12-10"
@@ -1563,7 +1563,7 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "since": "2026-12-23"
   },
@@ -1585,12 +1585,12 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-29T11:58:00Z",
+    "erddapNewest": "2026-12-30T12:20:00Z",
     "state": "unchecked",
-    "detail": "ERDDAP has not reached the 24 hours yet (its newest row is 2026-12-29 11:58 UTC)"
+    "detail": "ERDDAP has not reached the 24 hours yet (its newest row is 2026-12-30 12:20 UTC)"
    },
    "agree": false,
    "since": "2026-12-23"
@@ -1613,7 +1613,7 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
     "erddapNewest": "2026-09-30T10:52:00Z",
@@ -1642,15 +1642,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T07:45:00Z",
+    "erddapNewest": "2026-12-31T07:43:00Z",
     "state": "ok",
-    "coverage": 0.015,
+    "coverage": 0.009,
     "longestGapMin": 320,
-    "lastData": "2026-12-30T07:45:00Z",
-    "checkedTo": "2026-12-30T07:45:00Z"
+    "lastData": "2026-12-31T07:43:00Z",
+    "checkedTo": "2026-12-31T07:43:00Z"
    },
    "agree": true,
    "since": "2026-12-19"
@@ -1673,15 +1673,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T12:22:00Z",
+    "erddapNewest": "2026-12-31T11:55:00Z",
     "state": "ok",
     "coverage": 1.0,
     "longestGapMin": 0,
-    "lastData": "2026-12-30T12:22:00Z",
-    "checkedTo": "2026-12-30T12:22:00Z"
+    "lastData": "2026-12-31T11:55:00Z",
+    "checkedTo": "2026-12-31T11:55:00Z"
    },
    "agree": true,
    "since": "2026-12-14"
@@ -1704,7 +1704,7 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
     "erddapNewest": "2026-07-08T10:17:00Z",
@@ -1727,15 +1727,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T12:28:00Z",
+    "erddapNewest": "2026-12-31T12:00:00Z",
     "state": "ok",
     "coverage": 1.0,
     "longestGapMin": 0,
-    "lastData": "2026-12-30T12:28:00Z",
-    "checkedTo": "2026-12-30T12:28:00Z"
+    "lastData": "2026-12-31T12:00:00Z",
+    "checkedTo": "2026-12-31T12:00:00Z"
    },
    "agree": true,
    "since": "2026-12-23"
@@ -1752,7 +1752,7 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
     "erddapNewest": "2026-09-30T10:59:00Z",
@@ -1775,15 +1775,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T12:29:00Z",
+    "erddapNewest": "2026-12-31T12:02:00Z",
     "state": "ok",
     "coverage": 1.0,
     "longestGapMin": 0,
-    "lastData": "2026-12-30T12:29:00Z",
-    "checkedTo": "2026-12-30T12:29:00Z"
+    "lastData": "2026-12-31T12:02:00Z",
+    "checkedTo": "2026-12-31T12:02:00Z"
    },
    "agree": true,
    "since": "2026-12-14"
@@ -1806,7 +1806,7 @@
    "hoursGood": 2,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T00:00:00Z",
+   "lastData": "2027-01-01T00:00:00Z",
    "state": "ok",
    "since": "2026-12-23"
   },
@@ -1822,15 +1822,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T12:30:00Z",
+    "erddapNewest": "2026-12-31T12:03:00Z",
     "state": "ok",
     "coverage": 1.0,
     "longestGapMin": 0,
-    "lastData": "2026-12-30T12:30:00Z",
-    "checkedTo": "2026-12-30T12:30:00Z"
+    "lastData": "2026-12-31T12:03:00Z",
+    "checkedTo": "2026-12-31T12:03:00Z"
    },
    "agree": true,
    "since": "2026-12-19"
@@ -1847,15 +1847,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T12:30:00Z",
+    "erddapNewest": "2026-12-31T12:03:00Z",
     "state": "ok",
     "coverage": 1.0,
     "longestGapMin": 0,
-    "lastData": "2026-12-30T12:30:00Z",
-    "checkedTo": "2026-12-30T12:30:00Z"
+    "lastData": "2026-12-31T12:03:00Z",
+    "checkedTo": "2026-12-31T12:03:00Z"
    },
    "agree": true,
    "since": "2026-12-23"
@@ -1872,15 +1872,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T12:31:00Z",
+    "erddapNewest": "2026-12-31T12:04:00Z",
     "state": "ok",
     "coverage": 1.0,
     "longestGapMin": 0,
-    "lastData": "2026-12-30T12:31:00Z",
-    "checkedTo": "2026-12-30T12:31:00Z"
+    "lastData": "2026-12-31T12:04:00Z",
+    "checkedTo": "2026-12-31T12:04:00Z"
    },
    "agree": true,
    "since": "2026-12-14"
@@ -1897,7 +1897,7 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
     "erddapNewest": "2023-07-22T13:42:00Z",
@@ -1920,7 +1920,7 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
     "erddapNewest": "2025-07-30T09:16:00Z",
@@ -1943,15 +1943,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T12:33:00Z",
+    "erddapNewest": "2026-12-31T12:06:00Z",
     "state": "ok",
     "coverage": 1.0,
     "longestGapMin": 0,
-    "lastData": "2026-12-30T12:33:00Z",
-    "checkedTo": "2026-12-30T12:33:00Z"
+    "lastData": "2026-12-31T12:06:00Z",
+    "checkedTo": "2026-12-31T12:06:00Z"
    },
    "agree": true,
    "since": "2026-12-13"
@@ -1968,7 +1968,7 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "since": "2026-12-23"
   },
@@ -1984,15 +1984,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T03:27:00Z",
+    "erddapNewest": "2026-12-31T03:29:00Z",
     "state": "ok",
     "coverage": 1.0,
     "longestGapMin": 0,
-    "lastData": "2026-12-30T03:27:00Z",
-    "checkedTo": "2026-12-30T03:27:00Z"
+    "lastData": "2026-12-31T03:29:00Z",
+    "checkedTo": "2026-12-31T03:29:00Z"
    },
    "agree": true,
    "since": "2026-12-23"
@@ -2009,15 +2009,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T03:29:00Z",
+    "erddapNewest": "2026-12-31T03:31:00Z",
     "state": "ok",
     "coverage": 1.0,
     "longestGapMin": 0,
-    "lastData": "2026-12-30T03:29:00Z",
-    "checkedTo": "2026-12-30T03:29:00Z"
+    "lastData": "2026-12-31T03:31:00Z",
+    "checkedTo": "2026-12-31T03:31:00Z"
    },
    "agree": true,
    "since": "2026-12-23"
@@ -2034,7 +2034,7 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
     "erddapNewest": "2026-10-01T03:27:00Z",
@@ -2057,7 +2057,7 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "since": "2026-12-23"
   },
@@ -2073,15 +2073,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T03:05:00Z",
+    "erddapNewest": "2026-12-31T03:05:00Z",
     "state": "ok",
     "coverage": 0.111,
     "longestGapMin": 40,
-    "lastData": "2026-12-30T03:05:00Z",
-    "checkedTo": "2026-12-30T03:05:00Z"
+    "lastData": "2026-12-31T03:05:00Z",
+    "checkedTo": "2026-12-31T03:05:00Z"
    },
    "agree": true,
    "since": "2026-12-23"
@@ -2098,15 +2098,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T03:00:00Z",
+    "erddapNewest": "2026-12-31T03:00:00Z",
     "state": "no_data",
     "coverage": 0.0,
     "longestGapMin": 40,
     "lastData": null,
-    "checkedTo": "2026-12-30T03:00:00Z"
+    "checkedTo": "2026-12-31T03:00:00Z"
    },
    "agree": true,
    "since": "2026-12-23"
@@ -2123,7 +2123,7 @@
    "hoursGood": 2,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T00:00:00Z",
+   "lastData": "2027-01-01T00:00:00Z",
    "state": "ok",
    "since": "2026-12-23"
   },
@@ -2139,7 +2139,7 @@
    "hoursGood": 1,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T00:00:00Z",
+   "lastData": "2027-01-01T00:00:00Z",
    "state": "ok",
    "since": "2026-12-23"
   },
@@ -2155,15 +2155,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T03:33:00Z",
+    "erddapNewest": "2026-12-31T03:35:00Z",
     "state": "ok",
     "coverage": 1.0,
     "longestGapMin": 0,
-    "lastData": "2026-12-30T03:33:00Z",
-    "checkedTo": "2026-12-30T03:33:00Z"
+    "lastData": "2026-12-31T03:35:00Z",
+    "checkedTo": "2026-12-31T03:35:00Z"
    },
    "agree": true,
    "since": "2026-12-23"
@@ -2180,15 +2180,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T03:33:00Z",
+    "erddapNewest": "2026-12-31T03:35:00Z",
     "state": "ok",
     "coverage": 1.0,
     "longestGapMin": 0,
-    "lastData": "2026-12-30T03:33:00Z",
-    "checkedTo": "2026-12-30T03:33:00Z"
+    "lastData": "2026-12-31T03:35:00Z",
+    "checkedTo": "2026-12-31T03:35:00Z"
    },
    "agree": true,
    "since": "2026-12-23"
@@ -2205,15 +2205,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T03:17:00Z",
+    "erddapNewest": "2026-12-31T03:32:00Z",
     "state": "ok",
-    "coverage": 0.649,
+    "coverage": 0.583,
     "longestGapMin": 10,
-    "lastData": "2026-12-30T03:17:00Z",
-    "checkedTo": "2026-12-30T03:17:00Z"
+    "lastData": "2026-12-31T03:32:00Z",
+    "checkedTo": "2026-12-31T03:32:00Z"
    },
    "agree": true,
    "since": "2026-12-23"
@@ -2230,15 +2230,14 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T03:05:00Z",
-    "state": "ok",
-    "coverage": 0.111,
-    "longestGapMin": 40,
+    "erddapNewest": "2026-12-31T03:05:00Z",
+    "state": "no_data",
+    "coverage": 0.0,
     "lastData": "2026-12-30T03:05:00Z",
-    "checkedTo": "2026-12-30T03:05:00Z"
+    "detail": "ERDDAP's rows in the 24 hours hold no measured value"
    },
    "agree": true,
    "since": "2026-12-23"
@@ -2255,7 +2254,7 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "since": "2026-12-23"
   },
@@ -2271,15 +2270,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T03:13:00Z",
+    "erddapNewest": "2026-12-31T03:14:00Z",
     "state": "ok",
     "coverage": 1.0,
     "longestGapMin": 0,
-    "lastData": "2026-12-30T03:13:00Z",
-    "checkedTo": "2026-12-30T03:13:00Z"
+    "lastData": "2026-12-31T03:14:00Z",
+    "checkedTo": "2026-12-31T03:14:00Z"
    },
    "agree": true,
    "since": "2026-12-23"
@@ -2296,15 +2295,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T03:12:00Z",
+    "erddapNewest": "2026-12-31T03:13:00Z",
     "state": "ok",
     "coverage": 1.0,
     "longestGapMin": 0,
-    "lastData": "2026-12-30T03:12:00Z",
-    "checkedTo": "2026-12-30T03:12:00Z"
+    "lastData": "2026-12-31T03:13:00Z",
+    "checkedTo": "2026-12-31T03:13:00Z"
    },
    "agree": true,
    "since": "2026-12-23"
@@ -2321,7 +2320,7 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
     "erddapNewest": "2024-03-19T03:09:00Z",
@@ -2344,7 +2343,7 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "since": "2026-12-23"
   },
@@ -2360,15 +2359,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T03:05:00Z",
+    "erddapNewest": "2026-12-31T03:05:00Z",
     "state": "ok",
     "coverage": 0.111,
     "longestGapMin": 40,
-    "lastData": "2026-12-30T03:05:00Z",
-    "checkedTo": "2026-12-30T03:05:00Z"
+    "lastData": "2026-12-31T03:05:00Z",
+    "checkedTo": "2026-12-31T03:05:00Z"
    },
    "agree": true,
    "since": "2026-12-23"
@@ -2385,15 +2384,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T02:57:00Z",
+    "erddapNewest": "2026-12-31T03:12:00Z",
     "state": "ok",
-    "coverage": 0.73,
+    "coverage": 0.615,
     "longestGapMin": 10,
-    "lastData": "2026-12-30T02:57:00Z",
-    "checkedTo": "2026-12-30T02:57:00Z"
+    "lastData": "2026-12-31T03:12:00Z",
+    "checkedTo": "2026-12-31T03:12:00Z"
    },
    "agree": true,
    "since": "2026-12-23"
@@ -2410,7 +2409,7 @@
    "hoursGood": 1,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T00:00:00Z",
+   "lastData": "2027-01-01T00:00:00Z",
    "state": "ok",
    "since": "2026-12-23"
   },
@@ -2426,7 +2425,7 @@
    "hoursGood": 2,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T00:00:00Z",
+   "lastData": "2027-01-01T00:00:00Z",
    "state": "ok",
    "since": "2026-12-23"
   },
@@ -2442,7 +2441,7 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "since": "2026-12-23"
   },
@@ -2458,7 +2457,7 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
     "erddapNewest": "2025-12-07T11:03:00Z",
@@ -2481,7 +2480,7 @@
    "hoursGood": 2,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T00:00:00Z",
+   "lastData": "2027-01-01T00:00:00Z",
    "state": "ok",
    "since": "2026-12-23"
   },
@@ -2497,7 +2496,7 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
     "erddapNewest": "2023-07-22T13:42:00Z",
@@ -2520,15 +2519,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T11:58:00Z",
+    "erddapNewest": "2026-12-31T11:33:00Z",
     "state": "ok",
     "coverage": 1.0,
     "longestGapMin": 0,
-    "lastData": "2026-12-30T11:58:00Z",
-    "checkedTo": "2026-12-30T11:58:00Z"
+    "lastData": "2026-12-31T11:33:00Z",
+    "checkedTo": "2026-12-31T11:33:00Z"
    },
    "agree": true,
    "since": "2026-12-16"
@@ -2545,15 +2544,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T11:00:00Z",
+    "erddapNewest": "2026-12-31T11:00:00Z",
     "state": "ok",
     "coverage": 0.154,
     "longestGapMin": 50,
-    "lastData": "2026-12-30T10:10:00Z",
-    "checkedTo": "2026-12-30T11:00:00Z"
+    "lastData": "2026-12-31T10:10:00Z",
+    "checkedTo": "2026-12-31T11:00:00Z"
    },
    "agree": true,
    "since": "2026-12-23"
@@ -2570,15 +2569,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T11:57:00Z",
+    "erddapNewest": "2026-12-31T11:32:00Z",
     "state": "ok",
     "coverage": 1.0,
     "longestGapMin": 0,
-    "lastData": "2026-12-30T11:57:00Z",
-    "checkedTo": "2026-12-30T11:57:00Z"
+    "lastData": "2026-12-31T11:32:00Z",
+    "checkedTo": "2026-12-31T11:32:00Z"
    },
    "agree": true,
    "since": "2026-12-16"
@@ -2595,15 +2594,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T12:01:00Z",
+    "erddapNewest": "2026-12-31T11:31:00Z",
     "state": "ok",
     "coverage": 1.0,
     "longestGapMin": 0,
-    "lastData": "2026-12-30T12:01:00Z",
-    "checkedTo": "2026-12-30T12:01:00Z"
+    "lastData": "2026-12-31T11:31:00Z",
+    "checkedTo": "2026-12-31T11:31:00Z"
    },
    "agree": true,
    "since": "2026-12-16"
@@ -2620,7 +2619,7 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "since": "2026-12-23"
   },
@@ -2642,7 +2641,7 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "since": "2026-12-23"
   },
@@ -2658,15 +2657,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T12:02:00Z",
+    "erddapNewest": "2026-12-31T11:37:00Z",
     "state": "ok",
     "coverage": 1.0,
     "longestGapMin": 0,
-    "lastData": "2026-12-30T12:02:00Z",
-    "checkedTo": "2026-12-30T12:02:00Z"
+    "lastData": "2026-12-31T11:37:00Z",
+    "checkedTo": "2026-12-31T11:37:00Z"
    },
    "agree": true,
    "since": "2026-12-16"
@@ -2683,15 +2682,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T12:03:00Z",
+    "erddapNewest": "2026-12-31T11:38:00Z",
     "state": "ok",
     "coverage": 1.0,
     "longestGapMin": 0,
-    "lastData": "2026-12-30T12:03:00Z",
-    "checkedTo": "2026-12-30T12:03:00Z"
+    "lastData": "2026-12-31T11:38:00Z",
+    "checkedTo": "2026-12-31T11:38:00Z"
    },
    "agree": true,
    "since": "2026-12-16"
@@ -2708,15 +2707,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T12:03:00Z",
+    "erddapNewest": "2026-12-31T11:38:00Z",
     "state": "ok",
     "coverage": 1.0,
     "longestGapMin": 0,
-    "lastData": "2026-12-30T12:03:00Z",
-    "checkedTo": "2026-12-30T12:03:00Z"
+    "lastData": "2026-12-31T11:38:00Z",
+    "checkedTo": "2026-12-31T11:38:00Z"
    },
    "agree": true,
    "since": "2026-12-16"
@@ -2733,15 +2732,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T12:05:00Z",
+    "erddapNewest": "2026-12-31T11:40:00Z",
     "state": "ok",
     "coverage": 1.0,
     "longestGapMin": 0,
-    "lastData": "2026-12-30T12:05:00Z",
-    "checkedTo": "2026-12-30T12:05:00Z"
+    "lastData": "2026-12-31T11:40:00Z",
+    "checkedTo": "2026-12-31T11:40:00Z"
    },
    "agree": true,
    "since": "2026-12-16"
@@ -2758,15 +2757,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T12:07:00Z",
+    "erddapNewest": "2026-12-31T11:41:00Z",
     "state": "ok",
     "coverage": 1.0,
     "longestGapMin": 0,
-    "lastData": "2026-12-30T12:07:00Z",
-    "checkedTo": "2026-12-30T12:07:00Z"
+    "lastData": "2026-12-31T11:41:00Z",
+    "checkedTo": "2026-12-31T11:41:00Z"
    },
    "agree": true,
    "since": "2026-12-23"
@@ -2783,15 +2782,15 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "erddap": {
-    "erddapNewest": "2026-12-30T12:08:00Z",
+    "erddapNewest": "2026-12-31T11:42:00Z",
     "state": "ok",
     "coverage": 1.0,
     "longestGapMin": 0,
-    "lastData": "2026-12-30T12:08:00Z",
-    "checkedTo": "2026-12-30T12:08:00Z"
+    "lastData": "2026-12-31T11:42:00Z",
+    "checkedTo": "2026-12-31T11:42:00Z"
    },
    "agree": true,
    "since": "2026-12-16"
@@ -2814,7 +2813,7 @@
    "hoursGood": 2,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T00:00:00Z",
+   "lastData": "2027-01-01T00:00:00Z",
    "state": "ok",
    "since": "2026-12-23"
   },
@@ -2830,7 +2829,7 @@
    "hoursGood": 25,
    "hoursBad": 0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "state": "ok",
    "since": "2026-12-23"
   },
@@ -2909,7 +2908,7 @@
    "state": "ok",
    "coverage": 1.0,
    "longestGapMin": 0,
-   "lastData": "2026-12-31T02:20:00Z",
+   "lastData": "2027-01-01T02:20:00Z",
    "source": "PI data portal",
    "gauges": [
     {
@@ -2917,14 +2916,14 @@
      "state": "ok",
      "coverage": 1.0,
      "longestGapMin": 0,
-     "lastData": "2026-12-31T02:20:00Z"
+     "lastData": "2027-01-01T02:20:00Z"
     },
     {
      "gauge": "PARO2",
      "state": "ok",
      "coverage": 1.0,
      "longestGapMin": 0,
-     "lastData": "2026-12-31T02:20:00Z"
+     "lastData": "2027-01-01T02:20:00Z"
     }
    ],
    "since": "2026-11-15"
